@@ -1,0 +1,1247 @@
+{
+  "base_LSTPM_melbourne_seed0": {
+    "seed": 0,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_melbourne",
+      "saved_model": true,
+      "train": true,
+      "exp_id": "261801",
+      "seed": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "gpu": true,
+      "gpu_id": 0,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_melbourne_seed1": {
+    "seed": 1,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_melbourne",
+      "saved_model": true,
+      "train": true,
+      "exp_id": "363001",
+      "seed": 1,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "gpu": true,
+      "gpu_id": 0,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_melbourne_seed2": {
+    "seed": 2,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_melbourne",
+      "saved_model": true,
+      "train": true,
+      "exp_id": "363002",
+      "seed": 2,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "gpu": true,
+      "gpu_id": 0,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_palembang_seed0": {
+    "seed": 0,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_palembang",
+      "saved_model": true,
+      "train": true,
+      "seed": 0,
+      "exp_id": "261803",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_palembang_seed1": {
+    "seed": 1,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_palembang",
+      "saved_model": true,
+      "train": true,
+      "seed": 1,
+      "exp_id": "363021",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_palembang_seed2": {
+    "seed": 2,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_palembang",
+      "saved_model": true,
+      "train": true,
+      "seed": 2,
+      "exp_id": "363022",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_sydney_seed0": {
+    "seed": 0,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_sydney",
+      "saved_model": true,
+      "train": true,
+      "seed": 0,
+      "exp_id": "261802",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_sydney_seed1": {
+    "seed": 1,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_sydney",
+      "saved_model": true,
+      "train": true,
+      "seed": 1,
+      "exp_id": "363011",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_sydney_seed2": {
+    "seed": 2,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_sydney",
+      "saved_model": true,
+      "train": true,
+      "seed": 2,
+      "exp_id": "363012",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tangerang_seed0": {
+    "seed": 0,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tangerang",
+      "saved_model": true,
+      "train": true,
+      "seed": 0,
+      "exp_id": "261805",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tangerang_seed1": {
+    "seed": 1,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tangerang",
+      "saved_model": true,
+      "train": true,
+      "seed": 1,
+      "exp_id": "363041",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tangerang_seed2": {
+    "seed": 2,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tangerang",
+      "saved_model": true,
+      "train": true,
+      "seed": 2,
+      "exp_id": "363042",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tokyo_seed0": {
+    "seed": 0,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tokyo",
+      "saved_model": true,
+      "train": true,
+      "seed": 0,
+      "exp_id": "261804",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tokyo_seed1": {
+    "seed": 1,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tokyo",
+      "saved_model": true,
+      "train": true,
+      "seed": 1,
+      "exp_id": "363031",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_LSTPM_tokyo_seed2": {
+    "seed": 2,
+    "model_config": {
+      "task": "traj_loc_pred",
+      "model": "LSTPM",
+      "dataset": "std_tokyo",
+      "saved_model": true,
+      "train": true,
+      "seed": 2,
+      "exp_id": "363032",
+      "gpu": true,
+      "gpu_id": 0,
+      "min_session_len": 2,
+      "max_session_len": 50,
+      "min_sessions": 3,
+      "min_checkins": 2,
+      "window_size": 8,
+      "batch_size": 20,
+      "num_workers": 0,
+      "cache_dataset": true,
+      "history_type": "splice",
+      "cut_method": "others",
+      "traj_encoder": "LstpmEncoder",
+      "dataset_class": "TrajectoryDataset",
+      "executor": "TrajLocPredExecutor",
+      "evaluator": "TrajLocPredEvaluator",
+      "hidden_size": 500,
+      "emb_size": 500,
+      "dropout": 0.8,
+      "learning_rate": 0.0001,
+      "L2": 1e-06,
+      "max_epoch": 40,
+      "clip": 5.0,
+      "train_rate": 0.7,
+      "eval_rate": 0.1,
+      "lr_step": 2,
+      "lr_decay": 0.1,
+      "schedule_threshold": 0.001,
+      "loss_func": "default",
+      "load_best_epoch": true,
+      "hyper_tune": false,
+      "optimizer": "adam",
+      "early_stop_lr": 9e-06,
+      "debug": false,
+      "metrics": [
+        "Recall",
+        "F1",
+        "MRR",
+        "MAP",
+        "NDCG"
+      ],
+      "evaluate_method": "popularity",
+      "topk": 5,
+      "geo": {
+        "including_types": [
+          "Point"
+        ],
+        "Point": {
+          "venue_category_id": "enum",
+          "venue_category_name": "enum"
+        }
+      },
+      "usr": {
+        "properties": {}
+      },
+      "dyna": {
+        "including_types": [
+          "trajectory"
+        ],
+        "trajectory": {
+          "entity_id": "usr_id",
+          "location": "geo_id"
+        }
+      },
+      "distance_upper": 30.0,
+      "device": "cuda:0"
+    }
+  },
+  "base_STHGCN_palembang_seed1": {
+    "seed": 1,
+    "model_config": {
+      "dataset_args": {
+        "dataset_name": "palembang",
+        "min_poi_freq": 9,
+        "min_user_freq": 9,
+        "session_time_interval": 1440,
+        "threshold": 0.005,
+        "filter_mode": "jaccard",
+        "num_spatial_slots": 3000,
+        "spatial_slot_type": "linear",
+        "do_label_encode": true,
+        "only_last_metric": true,
+        "max_d_epsilon": 5
+      },
+      "model_args": {
+        "model_name": "sthgcn",
+        "intra_jaccard_threshold": 0.0,
+        "inter_jaccard_threshold": 0.01,
+        "sizes": "400-240",
+        "dropout_rate": 0.1,
+        "num_edge_type": 2,
+        "generate_edge_attr": true,
+        "embed_fusion_type": "concat",
+        "embed_size": 128,
+        "st_embed_size": 128,
+        "activation": "relu",
+        "phase_factor": 5,
+        "use_linear_trans": true,
+        "do_traj2traj": true,
+        "distance_encoder_type": "time",
+        "quantile": 0.85
+      },
+      "seq_transformer_args": {
+        "sequence_length": 20,
+        "header_num": 2,
+        "encoder_layers_num": 2,
+        "hidden_size": 512,
+        "dropout": 0.3,
+        "do_positional_encoding": true
+      },
+      "conv_args": {
+        "num_attention_heads": 4,
+        "residual_beta": 0.5,
+        "learn_beta": false,
+        "conv_dropout_rate": 0.1,
+        "trans_method": "add",
+        "edge_fusion_mode": "add",
+        "head_fusion_mode": "concat",
+        "time_fusion_mode": "add",
+        "residual_fusion_mode": "add",
+        "negative_slope": 0.2
+      },
+      "run_args": {
+        "seed": 1,
+        "gpu": 0,
+        "batch_size": 16,
+        "eval_batch_size": 64,
+        "learning_rate": 0.0001,
+        "do_train": true,
+        "do_validate": true,
+        "do_test": false,
+        "warm_up_steps": null,
+        "cooldown_rate": 1.5,
+        "max_steps": 100000,
+        "epoch": 20,
+        "valid_steps": 200,
+        "num_workers": 4,
+        "init_checkpoint": null,
+        "device": "cuda:0"
+      }
+    },
+    "protocol_config": "../../configs/protocol_inputs/protocol/formal_run_config.json"
+  }
+}

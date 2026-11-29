@@ -1,0 +1,7 @@
+﻿city,LinearDirect_lr,Logistic_C,MLPDirect_lr
+melbourne,0.01,0.1,0.003
+sydney,0.01,0.01,0.01
+palembang,0.01,10.0,0.003
+tokyo,0.01,10.0,0.003
+tangerang,0.01,1.0,0.003
+nyc,0.01,1.0,0.01

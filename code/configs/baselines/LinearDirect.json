@@ -1,0 +1,8 @@
+{
+  "model": "LinearDirect",
+  "k": 20,
+  "parameters": {
+    "learning_rate": "frozen_city"
+  },
+  "source_task": "04b_linear_listwise.py"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "LogisticPointwise",
+  "city": "nyc",
+  "seed": 1,
+  "k": 20,
+  "queries": 1347,
+  "metrics": {
+    "Recall@1": 0.3088344469190794,
+    "Recall@5": 0.5419450631031922,
+    "Recall@10": 0.621380846325167,
+    "Recall@20": 0.6703786191536748,
+    "NDCG@5": 0.4338220023973585,
+    "MRR": 0.4143191596859721
+  },
+  "statistical_scope": "single frozen backbone seed; TEST evaluation only",
+  "protocol": {
+    "model": "LogisticPointwise",
+    "k": 20,
+    "parameters": {
+      "C": 1.0
+    },
+    "source_task": "04c_logistic_pointwise.py"
+  },
+  "config": "external frozen-asset paper_k20 configuration",
+  "kind": "new_validation_run_not_historical_paper_result"
+}

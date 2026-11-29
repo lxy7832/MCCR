@@ -1,0 +1,28 @@
+{
+  "pytorch_gpu": {
+    "python": "3.10.12 (main, Jul 29 2024, 16:56:48) [GCC 11.4.0]",
+    "executable": "<source-root>/STHGCN_NYC_Preprocessing_20261109/05_environment/venv_gpu/bin/python",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.5.2",
+      "torch": "2.5.1+cu124",
+      "PyYAML": "6.0.2",
+      "torch-geometric": "2.6.1",
+      "torch-sparse": "0.6.18+pt25cu124",
+      "torch-scatter": "2.1.2+pt25cu124",
+      "scipy": "1.13.1",
+      "tqdm": "4.67.1"
+    }
+  },
+  "tensorflow_cpu": {
+    "python": "3.10.12 (main, Jul 29 2024, 16:56:48) [GCC 11.4.0]",
+    "executable": "<source-root>/\u5bc6\u5883\u6167\u773c/env/bin/python",
+    "packages": {
+      "numpy": "1.24.3",
+      "pandas": "2.0.3",
+      "tqdm": "4.67.1",
+      "tensorflow": "2.13.1"
+    }
+  }
+}

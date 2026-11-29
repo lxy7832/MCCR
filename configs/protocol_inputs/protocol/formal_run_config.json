@@ -1,0 +1,28 @@
+{
+  "dataset": "Main5/Palembang",
+  "backbone": "STHGCN",
+  "seed": 1,
+  "cuda": "CUDA 12.8 RTX 5070",
+  "base_epochs": 20,
+  "fold_epochs": 20,
+  "batch_size": 16,
+  "eval_batch_size": 64,
+  "learning_rate": 0.0001,
+  "max_steps": 100000,
+  "valid_steps": 200,
+  "num_workers": 4,
+  "cooldown_rate": 1.5,
+  "selection": "4*validation Recall@1 + validation Recall@20",
+  "oof_folds": "frozen OOF_CANONICAL_ASSIGNMENT.csv folds 0,1,2 grouped by trajectory; 20 epochs per fold",
+  "MCCR": {
+    "K": 20,
+    "feature_dim": 16,
+    "learning_rate": 0.003,
+    "ranker_seed": 1,
+    "epochs": 80,
+    "weight_decay": 0.0001,
+    "effective_mlp_seed": 1
+  },
+  "oof_graph": "Full graph with temporal neighbor sampling; held-out trajectories excluded from supervised TRAIN batches.",
+  "early_stopping": "No patience-based early stopping in recovered trainer; all 20 epochs with periodic validation checkpoint selection; max_steps=100000."
+}

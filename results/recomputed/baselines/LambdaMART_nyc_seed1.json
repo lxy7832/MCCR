@@ -1,0 +1,31 @@
+{
+  "model": "LambdaMART",
+  "city": "nyc",
+  "seed": 1,
+  "k": 20,
+  "queries": 1347,
+  "metrics": {
+    "Recall@1": 0.2984409799554566,
+    "Recall@5": 0.5590200445434298,
+    "Recall@10": 0.6332590942835932,
+    "Recall@20": 0.6703786191536748,
+    "NDCG@5": 0.43554201411634713,
+    "MRR": 0.40940435959070565
+  },
+  "statistical_scope": "single frozen backbone seed; TEST evaluation only",
+  "protocol": {
+    "model": "LambdaMART",
+    "k": 20,
+    "parameters": {
+      "objective": "lambdarank",
+      "n_estimators": 100,
+      "num_leaves": 15,
+      "learning_rate": 0.05,
+      "n_jobs": 3,
+      "verbosity": -1
+    },
+    "source_task": "12_extended_scorer_experiments.py"
+  },
+  "config": "external frozen-asset paper_k20 configuration",
+  "kind": "new_validation_run_not_historical_paper_result"
+}

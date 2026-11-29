@@ -1,0 +1,613 @@
+{
+  "record_type": "deterministic_metrics_from_historical_frozen_rankings",
+  "records": [
+    {
+      "model": "LSTPM",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 1,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.22717149220489977,
+        "Recall@5": 0.5025983667409057,
+        "Recall@10": 0.5991091314031181,
+        "Recall@20": 0.6785449146250928,
+        "NDCG@5": 0.37146108316545,
+        "MRR": 0.34928950214765553
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\_SECOND_BACKBONE_LSTPM_20261016\\NYC_UNIFIED_STRICT_V2\\LSTPM\\seed1\\TEST_PREDICTIONS.npz",
+      "sha256": "3483d61713cdbd21b75cad6826944e6f49e675254a56fbf10b7e8e07075353c7"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 1,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.2613214550853749,
+        "Recall@5": 0.5374907201187825,
+        "Recall@10": 0.6280623608017817,
+        "Recall@20": 0.6785449146250928,
+        "NDCG@5": 0.4101630179591719,
+        "MRR": 0.3861491890138067
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\_SECOND_BACKBONE_LSTPM_20261016\\NYC_UNIFIED_STRICT_V2\\LSTPM\\seed1\\TEST_PREDICTIONS.npz",
+      "sha256": "3483d61713cdbd21b75cad6826944e6f49e675254a56fbf10b7e8e07075353c7"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 0,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.09079229122055675,
+        "Recall@5": 0.20428265524625266,
+        "Recall@10": 0.26038543897216276,
+        "Recall@20": 0.3074946466809422,
+        "NDCG@5": 0.1499955411385635,
+        "MRR": 0.1460993910759807
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MELBOURNE_MCCR_VALIDATION\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "034981ce3a6aff396cc05e63b1c0a39125dc77708908b236009d2ce064de7994"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 0,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.10663811563169165,
+        "Recall@5": 0.223982869379015,
+        "Recall@10": 0.27366167023554605,
+        "Recall@20": 0.3074946466809422,
+        "NDCG@5": 0.16797532060864254,
+        "MRR": 0.16150167185955702
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MELBOURNE_MCCR_VALIDATION\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "034981ce3a6aff396cc05e63b1c0a39125dc77708908b236009d2ce064de7994"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 1,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.09550321199143469,
+        "Recall@5": 0.20728051391862956,
+        "Recall@10": 0.2535331905781585,
+        "Recall@20": 0.3057815845824411,
+        "NDCG@5": 0.15439749392023233,
+        "MRR": 0.14966477031720446
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\melbourne\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "0d9760ce8f4b0dd810f360661eb1829ad58badc588ac74eb7f1abf6e17b7f55a"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 1,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.11049250535331906,
+        "Recall@5": 0.22355460385438972,
+        "Recall@10": 0.2698072805139186,
+        "Recall@20": 0.3057815845824411,
+        "NDCG@5": 0.16969445078346532,
+        "MRR": 0.16385788223177472
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\melbourne\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "0d9760ce8f4b0dd810f360661eb1829ad58badc588ac74eb7f1abf6e17b7f55a"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 2,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.08993576017130621,
+        "Recall@5": 0.20171306209850107,
+        "Recall@10": 0.26081370449678803,
+        "Recall@20": 0.31263383297644537,
+        "NDCG@5": 0.14897234015019367,
+        "MRR": 0.14627929851371774
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\melbourne\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "35abef3e31f6482b8a7ff386eff2f08817b775637811ee3a15eda5dd92e3a74c"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 2,
+      "k": 20,
+      "queries": 2335,
+      "metrics": {
+        "Recall@1": 0.10278372591006424,
+        "Recall@5": 0.2252676659528908,
+        "Recall@10": 0.27708779443254816,
+        "Recall@20": 0.31263383297644537,
+        "NDCG@5": 0.1668891266897887,
+        "MRR": 0.16012749823936456
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\melbourne\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "35abef3e31f6482b8a7ff386eff2f08817b775637811ee3a15eda5dd92e3a74c"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 0,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.13832335329341316,
+        "Recall@5": 0.26467065868263473,
+        "Recall@10": 0.320059880239521,
+        "Recall@20": 0.36407185628742517,
+        "NDCG@5": 0.20414699250490342,
+        "MRR": 0.19775848661617534
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\sydney\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "23d6e3231be0351a9fb99259f0fa7ffa41adb32070c59112b767676b340b7c08"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 0,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.15389221556886226,
+        "Recall@5": 0.29191616766467066,
+        "Recall@10": 0.3338323353293413,
+        "Recall@20": 0.36407185628742517,
+        "NDCG@5": 0.2259237128849231,
+        "MRR": 0.21530036920764917
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\sydney\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "23d6e3231be0351a9fb99259f0fa7ffa41adb32070c59112b767676b340b7c08"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 1,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.1308383233532934,
+        "Recall@5": 0.26616766467065867,
+        "Recall@10": 0.3152694610778443,
+        "Recall@20": 0.36676646706586824,
+        "NDCG@5": 0.20260679238964008,
+        "MRR": 0.19474858971428163
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\sydney\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "6e9b132b407f2f4c5e7491402acd89f32219f2b2fc770cc6751735c7756ba372"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 1,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.14940119760479043,
+        "Recall@5": 0.2820359281437126,
+        "Recall@10": 0.33023952095808384,
+        "Recall@20": 0.36676646706586824,
+        "NDCG@5": 0.22014676037624964,
+        "MRR": 0.21184342968502998
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\sydney\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "6e9b132b407f2f4c5e7491402acd89f32219f2b2fc770cc6751735c7756ba372"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 2,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.13293413173652693,
+        "Recall@5": 0.2655688622754491,
+        "Recall@10": 0.3140718562874252,
+        "Recall@20": 0.36736526946107784,
+        "NDCG@5": 0.2028669695971078,
+        "MRR": 0.19515098348234627
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\sydney\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "9b8a8bce50d0a27d434463e97af78231f9b7b54536a1a1ea321b9725f3c7ea1c"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 2,
+      "k": 20,
+      "queries": 3340,
+      "metrics": {
+        "Recall@1": 0.15239520958083833,
+        "Recall@5": 0.29131736526946106,
+        "Recall@10": 0.338622754491018,
+        "Recall@20": 0.36736526946107784,
+        "NDCG@5": 0.22534336351704237,
+        "MRR": 0.21501466258995627
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\sydney\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "9b8a8bce50d0a27d434463e97af78231f9b7b54536a1a1ea321b9725f3c7ea1c"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 0,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.1132183908045977,
+        "Recall@5": 0.23390804597701148,
+        "Recall@10": 0.3022988505747126,
+        "Recall@20": 0.3718390804597701,
+        "NDCG@5": 0.17546515773034083,
+        "MRR": 0.17401800253803248
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\palembang\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "c4754b3a404cde8fd17a0ed04b2b49dafcd82e48b31955970681efa9d1beb3c7"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 0,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.11896551724137931,
+        "Recall@5": 0.23908045977011494,
+        "Recall@10": 0.3137931034482759,
+        "Recall@20": 0.3718390804597701,
+        "NDCG@5": 0.18084698166479116,
+        "MRR": 0.17949992389216482
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\palembang\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "c4754b3a404cde8fd17a0ed04b2b49dafcd82e48b31955970681efa9d1beb3c7"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 1,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.10919540229885058,
+        "Recall@5": 0.22586206896551725,
+        "Recall@10": 0.30344827586206896,
+        "Recall@20": 0.3626436781609195,
+        "NDCG@5": 0.1697285477363142,
+        "MRR": 0.16944234194177596
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\palembang\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "9dbc1a4c4d0df585d9f0bf868f0ef49ab59a23960b92dc5a8431af9bb2a551b5"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 1,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.11494252873563218,
+        "Recall@5": 0.23563218390804597,
+        "Recall@10": 0.3080459770114943,
+        "Recall@20": 0.3626436781609195,
+        "NDCG@5": 0.17666565230220238,
+        "MRR": 0.17493908863787944
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\palembang\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "9dbc1a4c4d0df585d9f0bf868f0ef49ab59a23960b92dc5a8431af9bb2a551b5"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 2,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.11206896551724138,
+        "Recall@5": 0.22873563218390805,
+        "Recall@10": 0.29942528735632185,
+        "Recall@20": 0.37126436781609196,
+        "NDCG@5": 0.1726866441831775,
+        "MRR": 0.172436492898899
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\palembang\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "5b97cedaf5cce7cce63c34d812fdf95dc1d6773c550c2bd46d370db0861f8003"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 2,
+      "k": 20,
+      "queries": 1740,
+      "metrics": {
+        "Recall@1": 0.11494252873563218,
+        "Recall@5": 0.23505747126436782,
+        "Recall@10": 0.31264367816091954,
+        "Recall@20": 0.37126436781609196,
+        "NDCG@5": 0.17660878327343296,
+        "MRR": 0.1754953628896842
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\palembang\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "5b97cedaf5cce7cce63c34d812fdf95dc1d6773c550c2bd46d370db0861f8003"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 0,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.23464711274060496,
+        "Recall@5": 0.39321723189734187,
+        "Recall@10": 0.46471127406049495,
+        "Recall@20": 0.5242896425297892,
+        "NDCG@5": 0.31910286982556635,
+        "MRR": 0.3118964212359385
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\tokyo\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "dcb93f775c74a9b59d6ee76dfcc2ad9bfef279e3cdb5e983d430226182c2ba6e"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 0,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.22823098075160403,
+        "Recall@5": 0.4078826764436297,
+        "Recall@10": 0.4857928505957837,
+        "Recall@20": 0.5242896425297892,
+        "NDCG@5": 0.3237103777246823,
+        "MRR": 0.31201680677150684
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\tokyo\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "dcb93f775c74a9b59d6ee76dfcc2ad9bfef279e3cdb5e983d430226182c2ba6e"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 1,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.23006416131989002,
+        "Recall@5": 0.4106324472960587,
+        "Recall@10": 0.47296058661778184,
+        "Recall@20": 0.5242896425297892,
+        "NDCG@5": 0.32499669247312435,
+        "MRR": 0.31158704744717153
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tokyo\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "dd132664fcf7a04cbc30983e56674ae34699b34b663436a062bddabed99dcecc"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 1,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.23556370302474794,
+        "Recall@5": 0.4188817598533456,
+        "Recall@10": 0.4830430797433547,
+        "Recall@20": 0.5242896425297892,
+        "NDCG@5": 0.3293323602855366,
+        "MRR": 0.31465729293156824
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tokyo\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "dd132664fcf7a04cbc30983e56674ae34699b34b663436a062bddabed99dcecc"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 2,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.230980751604033,
+        "Recall@5": 0.39780018331805683,
+        "Recall@10": 0.4674610449129239,
+        "Recall@20": 0.5132905591200734,
+        "NDCG@5": 0.3204289051753124,
+        "MRR": 0.3104595349907543
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tokyo\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "5d0e02c1b9fcdd15f7ea556bd656d5aff8e1a74456392af30bec60ef02611323"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 2,
+      "k": 20,
+      "queries": 1091,
+      "metrics": {
+        "Recall@1": 0.230980751604033,
+        "Recall@5": 0.4161319890009166,
+        "Recall@10": 0.48120989917506873,
+        "Recall@20": 0.5132905591200734,
+        "NDCG@5": 0.32866075802746975,
+        "MRR": 0.31376261328212685
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tokyo\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "5d0e02c1b9fcdd15f7ea556bd656d5aff8e1a74456392af30bec60ef02611323"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 0,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.15812319140140554,
+        "Recall@5": 0.31128565522943363,
+        "Recall@10": 0.3759818106655643,
+        "Recall@20": 0.444398511781728,
+        "NDCG@5": 0.23915286519945916,
+        "MRR": 0.2327987513505013
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\tangerang\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "df5c06463a3e5831b4e112e788dc28e28a8893e952b2a529f2e83abebd153afa"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 0,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.17362546506821,
+        "Recall@5": 0.3288548987184787,
+        "Recall@10": 0.3952046300124018,
+        "Recall@20": 0.444398511781728,
+        "NDCG@5": 0.25613999568464324,
+        "MRR": 0.24849076186179272
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM2\\MAIN5_MCCR_ONE_SEED\\cities\\tangerang\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "df5c06463a3e5831b4e112e788dc28e28a8893e952b2a529f2e83abebd153afa"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 1,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.15398925175692435,
+        "Recall@5": 0.31686647374948324,
+        "Recall@10": 0.37990905332782143,
+        "Recall@20": 0.44749896651508886,
+        "NDCG@5": 0.24050602564990828,
+        "MRR": 0.2322221476470299
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tangerang\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "864cac81cf55d73cf81df39efff96c02e3c12c8703b6ff15f0983d8c9b6be6d5"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 1,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.1694915254237288,
+        "Recall@5": 0.32616783794956594,
+        "Recall@10": 0.3933443571723853,
+        "Recall@20": 0.44749896651508886,
+        "NDCG@5": 0.25406792165849523,
+        "MRR": 0.24698309682055491
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tangerang\\seed1\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "864cac81cf55d73cf81df39efff96c02e3c12c8703b6ff15f0983d8c9b6be6d5"
+    },
+    {
+      "model": "LSTPM",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 2,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.14923522116577098,
+        "Recall@5": 0.3131459280694502,
+        "Recall@10": 0.3788755684167011,
+        "Recall@20": 0.44811905746176106,
+        "NDCG@5": 0.23627018301387576,
+        "MRR": 0.2285084944703566
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tangerang\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "b8c24fe2737b1361a46cf703a5c48c50156a587a01a569e3d8783129440271a1"
+    },
+    {
+      "model": "LSTPM+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 2,
+      "k": 20,
+      "queries": 4838,
+      "metrics": {
+        "Recall@1": 0.1711451012815213,
+        "Recall@5": 0.3245142620917735,
+        "Recall@10": 0.3929309632079372,
+        "Recall@20": 0.44811905746176106,
+        "NDCG@5": 0.2526031278640638,
+        "MRR": 0.24592917030764713
+      },
+      "statistical_scope": "single frozen model seed paired query mean",
+      "source": "nextpoi\\POI_Data\\assets\\LSTPM1\\MAIN5_LSTPM_MCCR_3SEEDS\\cities\\tangerang\\seed2\\results\\FINAL_FULL_RANKS.npz",
+      "sha256": "b8c24fe2737b1361a46cf703a5c48c50156a587a01a569e3d8783129440271a1"
+    }
+  ]
+}

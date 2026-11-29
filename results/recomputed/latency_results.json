@@ -1,0 +1,38 @@
+{
+  "kind": "new_measurement_not_historical_paper_result",
+  "mean_ms": 2.0026581044200933,
+  "p50_ms": 1.900200000818586,
+  "p95_ms": 3.3767000004445435,
+  "std_ms": 0.8206294505523446,
+  "observations": 4041,
+  "warmup": 10,
+  "passes": 3,
+  "batch_size": 1,
+  "city": "nyc",
+  "seed": 1,
+  "k": 20,
+  "torch": "2.7.0+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "scope": "topK sorting + Context15 + scaler/transfer/scorer + candidate rerank; excludes backbone and offline setup",
+  "paper_comparison": {
+    "mean_ms": 1.163,
+    "p95_ms": 1.5,
+    "mean_difference_ms": 0.8396581044200933,
+    "p95_difference_ms": 1.8767000004445435
+  },
+  "environment": {
+    "cpu": null,
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "cuda": null,
+    "cudnn": null,
+    "pytorch": "2.7.0+cu128",
+    "operating_system": "Windows-10-10.0.26200-SP0",
+    "source": "original 4041-query measurement metadata",
+    "unrecorded_fields": [
+      "cpu",
+      "cuda",
+      "cudnn"
+    ]
+  }
+}

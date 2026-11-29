@@ -1,0 +1,125 @@
+[
+  {
+    "result_file": "results/historical/paper_baseline_summary.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/paper_baseline_summary.csv",
+    "sha256": "5f2f714987c601f85b923161ca86d22c6a343a4c334679178c6cff4ec2eba46c",
+    "records": 1036,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/scorer_evidence_acceptance_final.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/scorer_evidence_acceptance_final.json",
+    "sha256": "e011314ea65580e730f3e6cb00645191488158120bd68bf0f15f61a6d3fa3390",
+    "records": null,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/recovery_damage_per_city.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/recovery_damage_per_city.csv",
+    "sha256": "23e584fea30a58f88d8665e354bdd97818d450573e75244e802a8d75670246f8",
+    "records": 30,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/recovery_damage_per_seed.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/recovery_damage_per_seed.csv",
+    "sha256": "6ba07d4f6b7efe9d1085beb194c4096a15a6f2f7cd1af93cf1906a47fd7c7fb8",
+    "records": 5,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/paired_bootstrap_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/paired_bootstrap_results.csv",
+    "sha256": "51359ca93ac6bdbe9c95a88d6ff830534e38da56379223df8276d7b1357c8a98",
+    "records": 178,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/cross_model_bootstrap_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/cross_model_bootstrap_results.csv",
+    "sha256": "42daa7034455cde748345eaa1dcd7aa5c41e331e3ead93c3b25901a5ff67c580",
+    "records": 84,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/online_efficiency_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/online_efficiency_results.csv",
+    "sha256": "047da0d4bc9995520e8ee374b1c001f00ca4b7ec5a509baf80178e21eafe2dfc",
+    "records": 13,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/linear_listwise_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/linear_listwise_results.csv",
+    "sha256": "c6776ddc109b7539bae5bc7d727a470b5eb2fc379fcf6a9235ce74b95ed55baf",
+    "records": 30,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/logistic_pointwise_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/logistic_pointwise_results.csv",
+    "sha256": "1e46650fd2336fcac55da9a552209d7c70ba012e6ebec280b9e3ec652a3f0e68",
+    "records": 30,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/additive_fusion_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/additive_fusion_results.csv",
+    "sha256": "b93d038a44573b2ceb4fe37d0b00203ca00856fbdaf9b59142bc1b3681e3663d",
+    "records": 30,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/lambdamart_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/lambdamart_results.csv",
+    "sha256": "a64ac4ecbd3fdaa8f1f2f5e15d9a5f94369a217627c83cb0efbbd4933071f742",
+    "records": 30,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/extended_scorer_results.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/extended_scorer_results.csv",
+    "sha256": "f70e84b2bca9504fd35b664fa624aeadbb82b11a231529c1ab7820e3899106d9",
+    "records": 480,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/k_sensitivity_extended.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/k_sensitivity_extended.csv",
+    "sha256": "61fb56215495e246c8acbe38665cee6e30546766831b3e26a5ec508b32e7d633",
+    "records": 210,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/feature_ablation_detailed.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/feature_ablation_detailed.csv",
+    "sha256": "a347a26c0a42d7a31f62919fed6528aae620c7ff9cd436cbde8584703224d12c",
+    "records": 150,
+    "source_aliases": []
+  },
+  {
+    "result_file": "results/historical/simple_baselines_comparison_eaffe35f.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/CAMERA_READY_FINAL_DELIVERY/02_Baseline_Experiments/simple_baselines_comparison.csv",
+    "sha256": "eaffe35f5c41badd4710477b22648cad3c33099f5708b0739265438b9bc5cf2d",
+    "records": 631,
+    "source_aliases": [
+      "CAMERA_READY_AUTORUN_20261120/simple_baselines_comparison.csv"
+    ]
+  },
+  {
+    "result_file": "results/historical/k_sensitivity_evidence_f1a0ec35.json",
+    "source": "CAMERA_READY_AUTORUN_20261120/CAMERA_READY_FINAL_DELIVERY/05_K_Sensitivity/k_sensitivity_evidence.csv",
+    "sha256": "f1a0ec35129fe90f1548e5b933436ff2de8f67f643b0a9be05df175e8a0bcb39",
+    "records": 240,
+    "source_aliases": [
+      "CAMERA_READY_AUTORUN_20261120/k_sensitivity_evidence.csv"
+    ]
+  },
+  {
+    "result_file": "results/historical/NYC_LSTPM_3SEED_COMPARISON_3ac394f8.json",
+    "source": "LSTPM_NYC_3SEED_SUPPLEMENT_20261120/NYC_LSTPM_3SEED_COMPARISON.csv",
+    "sha256": "3ac394f825bc46d87cc564fdd7fe14d87c249d9177f4880306e4e36cb40b1bc8",
+    "records": 35,
+    "source_aliases": []
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "city": "palembang",
+  "graph_args": {
+    "threshold": 0.005,
+    "filter_mode": "jaccard"
+  }
+}

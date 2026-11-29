@@ -1,0 +1,1268 @@
+{
+  "record_type": "metrics_derived_from_historical_formal_query_ranks",
+  "generator": "extract_formal_ranks.py (workspace)",
+  "sources": [
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed1.npz",
+      "sha256": "8cf90d13f9ba20575aae016b1df3d0f06d868932e4f7b7a7d86485cd577b77d0"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed11.npz",
+      "sha256": "e0ea3b3e1374440071a3c6cd8d7a01055a9e3ca22293c38264def564b54ff9c7"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed2.npz",
+      "sha256": "ed6130ad6e1c14787e84e62eb07e399215b5b8c3980e7169a8ec26ba547dbbfd"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed42.npz",
+      "sha256": "ce0375a78ca9d1794e45fe7b972c4650d5c615f427aa1fb372e2563a1a39afab"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed7.npz",
+      "sha256": "6f1bed786eab668d69a28ab231fd42e411bb987a273c980513804cbb46776be1"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed1.npz",
+      "sha256": "87e5bf0dc70735207f9f59d0e1caf8b58db9edcf110e773122f9643ced195812"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed11.npz",
+      "sha256": "62a6dfcc06a3d0cee31004e2db251420131db43c74423122ddd447abab870162"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed2.npz",
+      "sha256": "b71f2e7c7f9bce44c07a2ebf181b382fdeb99e6baa27148f1a16a5b1d2b93199"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed42.npz",
+      "sha256": "9c0ad566941a972bb8e22b5f95eaff092467a9a5247cb1f706be9cbd0bfa10f1"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed7.npz",
+      "sha256": "8e99bf29773b64f6d74cb243ec89518ee67c3f99f9423dbc90d0a77ed317b106"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed1.npz",
+      "sha256": "6b8797022fd46f5f5083c527b9e69b3affcbb4b7271ca512f19fa49e4a9757c9"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed11.npz",
+      "sha256": "2dd09401771b5b863c7f493c500e6cd1692edcbab3bc44b1c7bad86c40e1ad8b"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed2.npz",
+      "sha256": "b7f3b48929d4014f71e7860f05fd53c8e0dc8f33856c51931ca2a9f3691b7371"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed42.npz",
+      "sha256": "cb022701c344f09f6459635e6f90fcd84d78fbcf5a07a2adda86d309d2fbb8fe"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed7.npz",
+      "sha256": "0b0a093d474060057689294d5b51d93f4386e96c13f07277f7a0b1bfd33a173d"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed1.npz",
+      "sha256": "72983e771c01bc93c68fe3e15e3e0908a6559f5cdbed065263e7f9e2664fbc26"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed11.npz",
+      "sha256": "14972cb28e463de2d75374558d3c97d772ef17c655233252291c7c4a9e67006f"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed2.npz",
+      "sha256": "668c4b70c3cd0d0f25f72bd8e331ac2c357939a8c1be126d7339f5a2e74637f9"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed42.npz",
+      "sha256": "cbff5795e238a9ee496ec19c330371a2992a57b6d3a048baadcb8972fa72d9d3"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed7.npz",
+      "sha256": "cf7be4869d1c99927837a2ab2ec0d12ed8c597844ae6a9c4f6877a135de9de44"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed1.npz",
+      "sha256": "056883740054808e047962886dd73e8dc3fecec17ffc39b3f86198259583e645"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed11.npz",
+      "sha256": "fc8c5c84f0a3941366af576ba6174df5e391c90ccb99583ea95f214511f9ba2b"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed2.npz",
+      "sha256": "80a7eb19a8b990ebc43f3166e1e115a84764e80ec616c3d6e81296024be503be"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed42.npz",
+      "sha256": "79973b0f515da5fc5555cfa7be2197566c0fff9eb199503d153f62f09d166324"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed7.npz",
+      "sha256": "e0ec973a15e5470854684ef109c239c73058cdfb11b2b9a60d851f0deb7b0d33"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed1.npz",
+      "sha256": "b11596b23e86e9861ca4767d3d30424b952ded151fd66498a17f17222f3b2d01"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed11.npz",
+      "sha256": "607095ea364833eef3e088705aed82ede666f4c641239767977547822865491e"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed2.npz",
+      "sha256": "ff0ef958192c46100a05a1f6abde8f47495480b2188012b1fef907cf4245c91f"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed42.npz",
+      "sha256": "13808d231fb982bd2d48bea656c7c402d7e69975e19b29454ae19576d2b5aace"
+    },
+    {
+      "path": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed7.npz",
+      "sha256": "ba71032f375ace39c6db529d659445831339dd51d0a4138c0390e62fe0013156"
+    }
+  ],
+  "records": [
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 1,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.1746307558644657,
+        "Recall@5": 0.317984361424848,
+        "Recall@10": 0.3735881841876629,
+        "Recall@20": 0.43440486533449174,
+        "NDCG@5": 0.2505792504526185,
+        "MRR": 0.24422202336246931
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed1.npz",
+      "source_sha256": "8cf90d13f9ba20575aae016b1df3d0f06d868932e4f7b7a7d86485cd577b77d0"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 1,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.18853171155516943,
+        "Recall@5": 0.33970460469157254,
+        "Recall@10": 0.40312771503040834,
+        "Recall@20": 0.43440486533449174,
+        "NDCG@5": 0.27120277670602816,
+        "MRR": 0.2630538080008752
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed1.npz",
+      "source_sha256": "8cf90d13f9ba20575aae016b1df3d0f06d868932e4f7b7a7d86485cd577b77d0"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 11,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.17028670721112077,
+        "Recall@5": 0.31277150304083406,
+        "Recall@10": 0.368375325803649,
+        "Recall@20": 0.4309296264118158,
+        "NDCG@5": 0.2468795098710575,
+        "MRR": 0.2409440721720556
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed11.npz",
+      "source_sha256": "e0ea3b3e1374440071a3c6cd8d7a01055a9e3ca22293c38264def564b54ff9c7"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 11,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.18853171155516943,
+        "Recall@5": 0.3318853171155517,
+        "Recall@10": 0.39096437880104257,
+        "Recall@20": 0.4309296264118158,
+        "NDCG@5": 0.2649810968451109,
+        "MRR": 0.25803303774484054
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed11.npz",
+      "source_sha256": "e0ea3b3e1374440071a3c6cd8d7a01055a9e3ca22293c38264def564b54ff9c7"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 2,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.16681146828844484,
+        "Recall@5": 0.31016507384882713,
+        "Recall@10": 0.37185056472632494,
+        "Recall@20": 0.43788010425716767,
+        "NDCG@5": 0.24282317290271344,
+        "MRR": 0.23723401693418514
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed2.npz",
+      "source_sha256": "ed6130ad6e1c14787e84e62eb07e399215b5b8c3980e7169a8ec26ba547dbbfd"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 2,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.19548218940052128,
+        "Recall@5": 0.33796698523023455,
+        "Recall@10": 0.39009556907037357,
+        "Recall@20": 0.43788010425716767,
+        "NDCG@5": 0.2704897830106653,
+        "MRR": 0.26275383879633146
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed2.npz",
+      "source_sha256": "ed6130ad6e1c14787e84e62eb07e399215b5b8c3980e7169a8ec26ba547dbbfd"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 42,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.16941789748045177,
+        "Recall@5": 0.31016507384882713,
+        "Recall@10": 0.37532580364900087,
+        "Recall@20": 0.43527367506516074,
+        "NDCG@5": 0.24602520946971418,
+        "MRR": 0.2418943527758541
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed42.npz",
+      "source_sha256": "ce0375a78ca9d1794e45fe7b972c4650d5c615f427aa1fb372e2563a1a39afab"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 42,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.1902693310165074,
+        "Recall@5": 0.33970460469157254,
+        "Recall@10": 0.40139009556907035,
+        "Recall@20": 0.43527367506516074,
+        "NDCG@5": 0.26997411747545363,
+        "MRR": 0.2618075477096261
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed42.npz",
+      "source_sha256": "ce0375a78ca9d1794e45fe7b972c4650d5c615f427aa1fb372e2563a1a39afab"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 7,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.16507384882710685,
+        "Recall@5": 0.30755864465682015,
+        "Recall@10": 0.3649000868809731,
+        "Recall@20": 0.43440486533449174,
+        "NDCG@5": 0.24125641853034052,
+        "MRR": 0.2362716636341238
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed7.npz",
+      "source_sha256": "6f1bed786eab668d69a28ab231fd42e411bb987a273c980513804cbb46776be1"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seed": 7,
+      "k": 20,
+      "queries": 1151,
+      "metrics": {
+        "Recall@1": 0.18766290182450043,
+        "Recall@5": 0.3310165073848827,
+        "Recall@10": 0.3935708079930495,
+        "Recall@20": 0.43440486533449174,
+        "NDCG@5": 0.26503666182080626,
+        "MRR": 0.2588636022916455
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/melbourne_seed7.npz",
+      "source_sha256": "6f1bed786eab668d69a28ab231fd42e411bb987a273c980513804cbb46776be1"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 1,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.26651818856718634,
+        "Recall@5": 0.5248700816629547,
+        "Recall@10": 0.6109873793615441,
+        "Recall@20": 0.6703786191536748,
+        "NDCG@5": 0.4040361549195548,
+        "MRR": 0.3821552664369879
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed1.npz",
+      "source_sha256": "87e5bf0dc70735207f9f59d0e1caf8b58db9edcf110e773122f9643ced195812"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 1,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.30957683741648107,
+        "Recall@5": 0.5538233110616184,
+        "Recall@10": 0.629547141796585,
+        "Recall@20": 0.6703786191536748,
+        "NDCG@5": 0.4398244705865142,
+        "MRR": 0.41721095117376644
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed1.npz",
+      "source_sha256": "87e5bf0dc70735207f9f59d0e1caf8b58db9edcf110e773122f9643ced195812"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 11,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.2635486265775798,
+        "Recall@5": 0.5219005196733482,
+        "Recall@10": 0.607275426874536,
+        "Recall@20": 0.6718634001484781,
+        "NDCG@5": 0.40250537232426775,
+        "MRR": 0.3813403344968258
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed11.npz",
+      "source_sha256": "62a6dfcc06a3d0cee31004e2db251420131db43c74423122ddd447abab870162"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 11,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.3125463994060876,
+        "Recall@5": 0.5612472160356348,
+        "Recall@10": 0.635486265775798,
+        "Recall@20": 0.6718634001484781,
+        "NDCG@5": 0.4448449287795762,
+        "MRR": 0.42106839551480185
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed11.npz",
+      "source_sha256": "62a6dfcc06a3d0cee31004e2db251420131db43c74423122ddd447abab870162"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 2,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.2680029695619896,
+        "Recall@5": 0.5248700816629547,
+        "Recall@10": 0.6065330363771344,
+        "Recall@20": 0.6636971046770601,
+        "NDCG@5": 0.4058161231949421,
+        "MRR": 0.38376476544289473
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed2.npz",
+      "source_sha256": "b71f2e7c7f9bce44c07a2ebf181b382fdeb99e6baa27148f1a16a5b1d2b93199"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 2,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.303637713437268,
+        "Recall@5": 0.5508537490720119,
+        "Recall@10": 0.6273199703043801,
+        "Recall@20": 0.6636971046770601,
+        "NDCG@5": 0.43558091297708434,
+        "MRR": 0.41248491025719786
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed2.npz",
+      "source_sha256": "b71f2e7c7f9bce44c07a2ebf181b382fdeb99e6baa27148f1a16a5b1d2b93199"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 42,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.2613214550853749,
+        "Recall@5": 0.5226429101707498,
+        "Recall@10": 0.6161841128433556,
+        "Recall@20": 0.6718634001484781,
+        "NDCG@5": 0.40243886574784143,
+        "MRR": 0.38078944172263696
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed42.npz",
+      "source_sha256": "9c0ad566941a972bb8e22b5f95eaff092467a9a5247cb1f706be9cbd0bfa10f1"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 42,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.3051224944320713,
+        "Recall@5": 0.5560504825538233,
+        "Recall@10": 0.6288047512991833,
+        "Recall@20": 0.6718634001484781,
+        "NDCG@5": 0.4391450227966,
+        "MRR": 0.41550243435518935
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed42.npz",
+      "source_sha256": "9c0ad566941a972bb8e22b5f95eaff092467a9a5247cb1f706be9cbd0bfa10f1"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 7,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.26948775055679286,
+        "Recall@5": 0.5189309576837416,
+        "Recall@10": 0.6020786933927246,
+        "Recall@20": 0.6592427616926503,
+        "NDCG@5": 0.4035189579135246,
+        "MRR": 0.3826922990461281
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed7.npz",
+      "source_sha256": "8e99bf29773b64f6d74cb243ec89518ee67c3f99f9423dbc90d0a77ed317b106"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seed": 7,
+      "k": 20,
+      "queries": 1347,
+      "metrics": {
+        "Recall@1": 0.3051224944320713,
+        "Recall@5": 0.5463994060876021,
+        "Recall@10": 0.6191536748329621,
+        "Recall@20": 0.6592427616926503,
+        "NDCG@5": 0.4339804022527234,
+        "MRR": 0.4117273786243824
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/nyc_seed7.npz",
+      "source_sha256": "8e99bf29773b64f6d74cb243ec89518ee67c3f99f9423dbc90d0a77ed317b106"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 1,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.22770919067215364,
+        "Recall@5": 0.4170096021947874,
+        "Recall@10": 0.4883401920438957,
+        "Recall@20": 0.5706447187928669,
+        "NDCG@5": 0.32876483980929677,
+        "MRR": 0.31849617814632497
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed1.npz",
+      "source_sha256": "6b8797022fd46f5f5083c527b9e69b3affcbb4b7271ca512f19fa49e4a9757c9"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 1,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.27709190672153633,
+        "Recall@5": 0.4540466392318244,
+        "Recall@10": 0.51440329218107,
+        "Recall@20": 0.5706447187928669,
+        "NDCG@5": 0.37173425681429617,
+        "MRR": 0.36092227085525985
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed1.npz",
+      "source_sha256": "6b8797022fd46f5f5083c527b9e69b3affcbb4b7271ca512f19fa49e4a9757c9"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 11,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.24005486968449932,
+        "Recall@5": 0.41426611796982166,
+        "Recall@10": 0.4897119341563786,
+        "Recall@20": 0.5692729766803841,
+        "NDCG@5": 0.3314733082719562,
+        "MRR": 0.3243497267214875
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed11.npz",
+      "source_sha256": "2dd09401771b5b863c7f493c500e6cd1692edcbab3bc44b1c7bad86c40e1ad8b"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 11,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.2674897119341564,
+        "Recall@5": 0.4458161865569273,
+        "Recall@10": 0.5130315500685871,
+        "Recall@20": 0.5692729766803841,
+        "NDCG@5": 0.3616834283204346,
+        "MRR": 0.3515587008725491
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed11.npz",
+      "source_sha256": "2dd09401771b5b863c7f493c500e6cd1692edcbab3bc44b1c7bad86c40e1ad8b"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 2,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.23593964334705075,
+        "Recall@5": 0.41975308641975306,
+        "Recall@10": 0.48559670781893005,
+        "Recall@20": 0.5610425240054869,
+        "NDCG@5": 0.3349840228611624,
+        "MRR": 0.325396760496902
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed2.npz",
+      "source_sha256": "b7f3b48929d4014f71e7860f05fd53c8e0dc8f33856c51931ca2a9f3691b7371"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 2,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.2729766803840878,
+        "Recall@5": 0.438957475994513,
+        "Recall@10": 0.51440329218107,
+        "Recall@20": 0.5610425240054869,
+        "NDCG@5": 0.3627398327257951,
+        "MRR": 0.3552877556792119
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed2.npz",
+      "source_sha256": "b7f3b48929d4014f71e7860f05fd53c8e0dc8f33856c51931ca2a9f3691b7371"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 42,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.21810699588477367,
+        "Recall@5": 0.411522633744856,
+        "Recall@10": 0.47050754458161864,
+        "Recall@20": 0.5363511659807956,
+        "NDCG@5": 0.3226287158978812,
+        "MRR": 0.3104456192511931
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed42.npz",
+      "source_sha256": "cb022701c344f09f6459635e6f90fcd84d78fbcf5a07a2adda86d309d2fbb8fe"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 42,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.2757201646090535,
+        "Recall@5": 0.4252400548696845,
+        "Recall@10": 0.49794238683127573,
+        "Recall@20": 0.5363511659807956,
+        "NDCG@5": 0.35538540211429953,
+        "MRR": 0.3497877467551968
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed42.npz",
+      "source_sha256": "cb022701c344f09f6459635e6f90fcd84d78fbcf5a07a2adda86d309d2fbb8fe"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 7,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.23045267489711935,
+        "Recall@5": 0.41838134430727025,
+        "Recall@10": 0.49657064471879286,
+        "Recall@20": 0.5706447187928669,
+        "NDCG@5": 0.33215036677242543,
+        "MRR": 0.3230965064108779
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed7.npz",
+      "source_sha256": "0b0a093d474060057689294d5b51d93f4386e96c13f07277f7a0b1bfd33a173d"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seed": 7,
+      "k": 20,
+      "queries": 729,
+      "metrics": {
+        "Recall@1": 0.2825788751714678,
+        "Recall@5": 0.44718792866941015,
+        "Recall@10": 0.51440329218107,
+        "Recall@20": 0.5706447187928669,
+        "NDCG@5": 0.3703267570687155,
+        "MRR": 0.3625233728749725
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/palembang_seed7.npz",
+      "source_sha256": "0b0a093d474060057689294d5b51d93f4386e96c13f07277f7a0b1bfd33a173d"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 1,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.23131443298969073,
+        "Recall@5": 0.3698453608247423,
+        "Recall@10": 0.4381443298969072,
+        "Recall@20": 0.485180412371134,
+        "NDCG@5": 0.3050937836781661,
+        "MRR": 0.3000505727938911
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed1.npz",
+      "source_sha256": "72983e771c01bc93c68fe3e15e3e0908a6559f5cdbed065263e7f9e2664fbc26"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 1,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.24935567010309279,
+        "Recall@5": 0.40786082474226804,
+        "Recall@10": 0.4574742268041237,
+        "Recall@20": 0.485180412371134,
+        "NDCG@5": 0.3324610247444219,
+        "MRR": 0.31998665003014626
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed1.npz",
+      "source_sha256": "72983e771c01bc93c68fe3e15e3e0908a6559f5cdbed065263e7f9e2664fbc26"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 11,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.23002577319587628,
+        "Recall@5": 0.36662371134020616,
+        "Recall@10": 0.43105670103092786,
+        "Recall@20": 0.4787371134020619,
+        "NDCG@5": 0.30362158434327846,
+        "MRR": 0.29867222469233906
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed11.npz",
+      "source_sha256": "14972cb28e463de2d75374558d3c97d772ef17c655233252291c7c4a9e67006f"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 11,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.2545103092783505,
+        "Recall@5": 0.4065721649484536,
+        "Recall@10": 0.45103092783505155,
+        "Recall@20": 0.4787371134020619,
+        "NDCG@5": 0.33326817256643915,
+        "MRR": 0.32074642096578593
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed11.npz",
+      "source_sha256": "14972cb28e463de2d75374558d3c97d772ef17c655233252291c7c4a9e67006f"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 2,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.22873711340206185,
+        "Recall@5": 0.3711340206185567,
+        "Recall@10": 0.42847938144329895,
+        "Recall@20": 0.47680412371134023,
+        "NDCG@5": 0.3036677468867047,
+        "MRR": 0.2964411377326662
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed2.npz",
+      "source_sha256": "668c4b70c3cd0d0f25f72bd8e331ac2c357939a8c1be126d7339f5a2e74637f9"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 2,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.24548969072164947,
+        "Recall@5": 0.39948453608247425,
+        "Recall@10": 0.44587628865979384,
+        "Recall@20": 0.47680412371134023,
+        "NDCG@5": 0.3275991834892626,
+        "MRR": 0.3164301166146445
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed2.npz",
+      "source_sha256": "668c4b70c3cd0d0f25f72bd8e331ac2c357939a8c1be126d7339f5a2e74637f9"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 42,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.23131443298969073,
+        "Recall@5": 0.37306701030927836,
+        "Recall@10": 0.42010309278350516,
+        "Recall@20": 0.47487113402061853,
+        "NDCG@5": 0.3053109652524459,
+        "MRR": 0.2969165917467489
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed42.npz",
+      "source_sha256": "cbff5795e238a9ee496ec19c330371a2992a57b6d3a048baadcb8972fa72d9d3"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 42,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.24613402061855671,
+        "Recall@5": 0.4014175257731959,
+        "Recall@10": 0.44587628865979384,
+        "Recall@20": 0.47487113402061853,
+        "NDCG@5": 0.3287390088848709,
+        "MRR": 0.3167739651329007
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed42.npz",
+      "source_sha256": "cbff5795e238a9ee496ec19c330371a2992a57b6d3a048baadcb8972fa72d9d3"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 7,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.23131443298969073,
+        "Recall@5": 0.3788659793814433,
+        "Recall@10": 0.4336340206185567,
+        "Recall@20": 0.4896907216494845,
+        "NDCG@5": 0.30942460901962304,
+        "MRR": 0.30095489483641
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed7.npz",
+      "source_sha256": "cf7be4869d1c99927837a2ab2ec0d12ed8c597844ae6a9c4f6877a135de9de44"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seed": 7,
+      "k": 20,
+      "queries": 1552,
+      "metrics": {
+        "Recall@1": 0.25128865979381443,
+        "Recall@5": 0.40850515463917525,
+        "Recall@10": 0.4574742268041237,
+        "Recall@20": 0.4896907216494845,
+        "NDCG@5": 0.33415044062421106,
+        "MRR": 0.3219880746891546
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/sydney_seed7.npz",
+      "source_sha256": "cf7be4869d1c99927837a2ab2ec0d12ed8c597844ae6a9c4f6877a135de9de44"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 1,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.29021372328458944,
+        "Recall@5": 0.4881889763779528,
+        "Recall@10": 0.557180352455943,
+        "Recall@20": 0.6299212598425197,
+        "NDCG@5": 0.3960756563594469,
+        "MRR": 0.38380641372552526
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed1.npz",
+      "source_sha256": "056883740054808e047962886dd73e8dc3fecec17ffc39b3f86198259583e645"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 1,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.333708286464192,
+        "Recall@5": 0.5230596175478065,
+        "Recall@10": 0.5744281964754405,
+        "Recall@20": 0.6299212598425197,
+        "NDCG@5": 0.4349239006836616,
+        "MRR": 0.4208794505334104
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed1.npz",
+      "source_sha256": "056883740054808e047962886dd73e8dc3fecec17ffc39b3f86198259583e645"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 11,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.291713535808024,
+        "Recall@5": 0.4874390701162355,
+        "Recall@10": 0.5631796025496812,
+        "Recall@20": 0.6280464941882264,
+        "NDCG@5": 0.39624664225898065,
+        "MRR": 0.38512306518404105
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed11.npz",
+      "source_sha256": "fc8c5c84f0a3941366af576ba6174df5e391c90ccb99583ea95f214511f9ba2b"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 11,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.3359580052493438,
+        "Recall@5": 0.5230596175478065,
+        "Recall@10": 0.583427071616048,
+        "Recall@20": 0.6280464941882264,
+        "NDCG@5": 0.43703214912727467,
+        "MRR": 0.424226972500876
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed11.npz",
+      "source_sha256": "fc8c5c84f0a3941366af576ba6174df5e391c90ccb99583ea95f214511f9ba2b"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 2,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.2980877390326209,
+        "Recall@5": 0.49268841394825647,
+        "Recall@10": 0.567679040119985,
+        "Recall@20": 0.6314210723659542,
+        "NDCG@5": 0.40158014836494244,
+        "MRR": 0.38965441461698275
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed2.npz",
+      "source_sha256": "80a7eb19a8b990ebc43f3166e1e115a84764e80ec616c3d6e81296024be503be"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 2,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.33145856767904014,
+        "Recall@5": 0.5200599925009374,
+        "Recall@10": 0.5811773528308961,
+        "Recall@20": 0.6314210723659542,
+        "NDCG@5": 0.4328321044429895,
+        "MRR": 0.4198818711361121
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed2.npz",
+      "source_sha256": "80a7eb19a8b990ebc43f3166e1e115a84764e80ec616c3d6e81296024be503be"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 42,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.28721409823772026,
+        "Recall@5": 0.48931383577052867,
+        "Recall@10": 0.5583052118485189,
+        "Recall@20": 0.6284214473190851,
+        "NDCG@5": 0.39573310255328226,
+        "MRR": 0.38276643091711354
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed42.npz",
+      "source_sha256": "79973b0f515da5fc5555cfa7be2197566c0fff9eb199503d153f62f09d166324"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 42,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.32845894263217096,
+        "Recall@5": 0.5133108361454818,
+        "Recall@10": 0.5841769778777652,
+        "Recall@20": 0.6284214473190851,
+        "NDCG@5": 0.4285181894449406,
+        "MRR": 0.4172259479318636
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed42.npz",
+      "source_sha256": "79973b0f515da5fc5555cfa7be2197566c0fff9eb199503d153f62f09d166324"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 7,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.29058867641544806,
+        "Recall@5": 0.48893888263967006,
+        "Recall@10": 0.551931008623922,
+        "Recall@20": 0.6171728533933258,
+        "NDCG@5": 0.39703808362317394,
+        "MRR": 0.38377924295864363
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed7.npz",
+      "source_sha256": "e0ec973a15e5470854684ef109c239c73058cdfb11b2b9a60d851f0deb7b0d33"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seed": 7,
+      "k": 20,
+      "queries": 2667,
+      "metrics": {
+        "Recall@1": 0.32808398950131235,
+        "Recall@5": 0.5170603674540682,
+        "Recall@10": 0.5770528683914511,
+        "Recall@20": 0.6171728533933258,
+        "NDCG@5": 0.42947691024017265,
+        "MRR": 0.41559159948438734
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tangerang_seed7.npz",
+      "source_sha256": "e0ec973a15e5470854684ef109c239c73058cdfb11b2b9a60d851f0deb7b0d33"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 1,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.2513781697905182,
+        "Recall@5": 0.4476295479603087,
+        "Recall@10": 0.5027563395810364,
+        "Recall@20": 0.565600882028666,
+        "NDCG@5": 0.35717876013768113,
+        "MRR": 0.3432954355862658
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed1.npz",
+      "source_sha256": "b11596b23e86e9861ca4767d3d30424b952ded151fd66498a17f17222f3b2d01"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 1,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.2866593164277839,
+        "Recall@5": 0.48401323042998895,
+        "Recall@10": 0.5424476295479603,
+        "Recall@20": 0.565600882028666,
+        "NDCG@5": 0.392183661021075,
+        "MRR": 0.37574755812175265
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed1.npz",
+      "source_sha256": "b11596b23e86e9861ca4767d3d30424b952ded151fd66498a17f17222f3b2d01"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 11,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.2535832414553473,
+        "Recall@5": 0.4421168687982359,
+        "Recall@10": 0.5093715545755237,
+        "Recall@20": 0.5755237045203969,
+        "NDCG@5": 0.3544362505304462,
+        "MRR": 0.34317053813865495
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed11.npz",
+      "source_sha256": "607095ea364833eef3e088705aed82ede666f4c641239767977547822865491e"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 11,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.28114663726571115,
+        "Recall@5": 0.4796030871003308,
+        "Recall@10": 0.5534729878721059,
+        "Recall@20": 0.5755237045203969,
+        "NDCG@5": 0.38867609670225645,
+        "MRR": 0.3737105679969388
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed11.npz",
+      "source_sha256": "607095ea364833eef3e088705aed82ede666f4c641239767977547822865491e"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 2,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.25909592061742004,
+        "Recall@5": 0.42998897464167585,
+        "Recall@10": 0.49834619625137816,
+        "Recall@20": 0.5678059536934951,
+        "NDCG@5": 0.3507351866444271,
+        "MRR": 0.34273337886479444
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed2.npz",
+      "source_sha256": "ff0ef958192c46100a05a1f6abde8f47495480b2188012b1fef907cf4245c91f"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 2,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.278941565600882,
+        "Recall@5": 0.4807056229327453,
+        "Recall@10": 0.5369349503858876,
+        "Recall@20": 0.5678059536934951,
+        "NDCG@5": 0.38610525739944707,
+        "MRR": 0.36895625268530063
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed2.npz",
+      "source_sha256": "ff0ef958192c46100a05a1f6abde8f47495480b2188012b1fef907cf4245c91f"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 42,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.25248070562293273,
+        "Recall@5": 0.4476295479603087,
+        "Recall@10": 0.5093715545755237,
+        "Recall@20": 0.5711135611907387,
+        "NDCG@5": 0.3574302210663833,
+        "MRR": 0.3440856846144322
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed42.npz",
+      "source_sha256": "13808d231fb982bd2d48bea656c7c402d7e69975e19b29454ae19576d2b5aace"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 42,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.29437706725468576,
+        "Recall@5": 0.47078280044101434,
+        "Recall@10": 0.5424476295479603,
+        "Recall@20": 0.5711135611907387,
+        "NDCG@5": 0.3898569985702091,
+        "MRR": 0.3793009942987838
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed42.npz",
+      "source_sha256": "13808d231fb982bd2d48bea656c7c402d7e69975e19b29454ae19576d2b5aace"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 7,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.25027563395810365,
+        "Recall@5": 0.4421168687982359,
+        "Recall@10": 0.5060639470782801,
+        "Recall@20": 0.5744211686879823,
+        "NDCG@5": 0.3546687609214064,
+        "MRR": 0.3433271606302707
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed7.npz",
+      "source_sha256": "ba71032f375ace39c6db529d659445831339dd51d0a4138c0390e62fe0013156"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seed": 7,
+      "k": 20,
+      "queries": 907,
+      "metrics": {
+        "Recall@1": 0.28335170893054024,
+        "Recall@5": 0.48180815876515987,
+        "Recall@10": 0.5501653803748622,
+        "Recall@20": 0.5744211686879823,
+        "NDCG@5": 0.38970811953905315,
+        "MRR": 0.37445851797544144
+      },
+      "statistical_scope": "per-query mean within a single frozen model seed",
+      "source": "CAMERA_READY_AUTORUN_20261120/paired/tokyo_seed7.npz",
+      "source_sha256": "ba71032f375ace39c6db529d659445831339dd51d0a4138c0390e62fe0013156"
+    }
+  ]
+}

@@ -1,0 +1,1517 @@
+{
+  "record_type": "deterministic_aggregation_of_historical_ranks",
+  "records": [
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.2657757980697847,
+      "seed_sd": 0.0033200712360798574,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.5226429101707497,
+      "seed_sd": 0.00246223072780652,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.6086117297698589,
+      "seed_sd": 0.005286112284756612,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.6674090571640682,
+      "seed_sd": 0.005678195449435199,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.4036630948200261,
+      "seed_sd": 0.0013815334475897286,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.3821484214290947,
+      "seed_sd": 0.0011627820109609882,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.16924413553431797,
+      "seed_sd": 0.003655201384528699,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.3117289313640313,
+      "seed_sd": 0.003952845583345734,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.37080799304952217,
+      "seed_sd": 0.004184741817130237,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.43457862728062563,
+      "seed_sd": 0.002487892452350362,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.24551271224528884,
+      "seed_sd": 0.003645211126407872,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.2401132257757376,
+      "seed_sd": 0.0033087905635860843,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.23054123711340205,
+      "seed_sd": 0.0011526123595359838,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.37190721649484537,
+      "seed_sd": 0.004542411528869734,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.4302835051546392,
+      "seed_sd": 0.006717737896380602,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.48105670103092785,
+      "seed_sd": 0.00619026346622445,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.3054237378360437,
+      "seed_sd": 0.002369589577076269,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.29860708436041106,
+      "seed_sd": 0.0019460990611175437,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.23045267489711935,
+      "seed_sd": 0.008400170585676194,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.41618655692729767,
+      "seed_sd": 0.0033035924770349182,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.48614540466392314,
+      "seed_sd": 0.009631544406881735,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5615912208504801,
+      "seed_sd": 0.01466545652774114,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.3300002507225444,
+      "seed_sd": 0.004676982149241473,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.3203569582053571,
+      "seed_sd": 0.006134820173078764,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.25336273428886436,
+      "seed_sd": 0.003433828335699532,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.441896361631753,
+      "seed_sd": 0.007204546528204861,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.5051819184123485,
+      "seed_sd": 0.0047035786125031185,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5708930540242558,
+      "seed_sd": 0.004227186221098276,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.35488983586006884,
+      "seed_sd": 0.002702242366530536,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.34332243956688363,
+      "seed_sd": 0.00048820104994249595,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.29156355455568056,
+      "seed_sd": 0.00400866809475939,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4893138357705286,
+      "seed_sd": 0.0020191844046248504,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.5596550431196101,
+      "seed_sd": 0.006008616610126798,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.6269966254218223,
+      "seed_sd": 0.0056517266385952,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.39733472663196523,
+      "seed_sd": 0.0024210528705910983,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.38502591348046117,
+      "seed_sd": 0.0027193330855477932,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.23503286727787684,
+      "seed_sd": 0.002499815307427051,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4062065804376912,
+      "seed_sd": 0.0015192837853023843,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.4704147728800086,
+      "seed_sd": 0.002230256279602766,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5350232457216224,
+      "seed_sd": 0.0033758151570334387,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.32663225265918217,
+      "seed_sd": 0.0007711912371687358,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.31748512427777015,
+      "seed_sd": 0.001317925256469815,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.3072011878247959,
+      "seed_sd": 0.0037267707195281696,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.553674832962138,
+      "seed_sd": 0.005565453545357484,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.6280623608017818,
+      "seed_sd": 0.005869112212636179,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.6674090571640682,
+      "seed_sd": 0.005678195449435199,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.43867514747849967,
+      "seed_sd": 0.004219681492985814,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Foursquare-NYC",
+      "city": "nyc",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.4155988139850676,
+      "seed_sd": 0.0037818317531672432,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.19009556907037362,
+      "seed_sd": 0.0031565425064439497,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.3360556038227628,
+      "seed_sd": 0.004273978758036088,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.3958297132927889,
+      "seed_sd": 0.006038071365384555,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.43457862728062563,
+      "seed_sd": 0.002487892452350362,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.26833688717161286,
+      "seed_sd": 0.0030692679284580883,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "melbourne",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.26090236690866375,
+      "seed_sd": 0.0023057325419745976,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.24935567010309279,
+      "seed_sd": 0.003729328899094783,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4047680412371134,
+      "seed_sd": 0.00405978969124312,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.4515463917525773,
+      "seed_sd": 0.005806123879416892,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.48105670103092785,
+      "seed_sd": 0.00619026346622445,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.33124356606184113,
+      "seed_sd": 0.0028976493857794713,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "sydney",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.3191850454865264,
+      "seed_sd": 0.002466798405988001,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.2751714677640603,
+      "seed_sd": 0.005538169887019582,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4422496570644719,
+      "seed_sd": 0.010913758178829119,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.5108367626886146,
+      "seed_sd": 0.0072326070378403605,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5615912208504801,
+      "seed_sd": 0.01466545652774114,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.36437393540870816,
+      "seed_sd": 0.006714038793164214,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "palembang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.35601596940743807,
+      "seed_sd": 0.005603712814245498,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.2848952590959206,
+      "seed_sd": 0.006018674339120695,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4793825799338478,
+      "seed_sd": 0.005076456199877099,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.5450937155457553,
+      "seed_sd": 0.006642721204583043,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5708930540242558,
+      "seed_sd": 0.004227186221098276,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.3893060266464082,
+      "seed_sd": 0.0022015769266725375,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tokyo",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.37443477821564347,
+      "seed_sd": 0.003739743843279483,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.3315335583052118,
+      "seed_sd": 0.0033787417551012573,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.5193100862392201,
+      "seed_sd": 0.0041753013594525825,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.5800524934383202,
+      "seed_sd": 0.004192103444881498,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.6269966254218223,
+      "seed_sd": 0.0056517266385952,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.43255665078780775,
+      "seed_sd": 0.003588307540844447,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "tangerang",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.41956116831732987,
+      "seed_sd": 0.003347431027914218,
+      "statistical_scope": "query mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@1",
+      "mean": 0.26621030486773184,
+      "seed_sd": 0.0009694306082515112,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@5",
+      "mean": 0.4363531936594832,
+      "seed_sd": 0.004203928111486908,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@10",
+      "mean": 0.4966718153436112,
+      "seed_sd": 0.002422124107182755,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "Recall@20",
+      "mean": 0.5350232457216224,
+      "seed_sd": 0.0033758151570334387,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "NDCG@5",
+      "mean": 0.3571634132152756,
+      "seed_sd": 0.002239424445797934,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    },
+    {
+      "model": "STHGCN+MCCR",
+      "dataset": "Massive-STEPS",
+      "city": "Main5_equal_city",
+      "seeds": [
+        1,
+        2,
+        7,
+        11,
+        42
+      ],
+      "k": 20,
+      "metric": "MRR",
+      "mean": 0.34601986566712023,
+      "seed_sd": 0.001405721368702681,
+      "statistical_scope": "equal-city mean within seed, then mean/sample SD across seeds",
+      "source": "results/historical/sthgcn_formal_query_rank_metrics.json"
+    }
+  ]
+}

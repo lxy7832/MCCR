@@ -1,0 +1,60 @@
+{
+  "record_type": "historical_asset_transcription",
+  "source": {
+    "project_relative_path": "CAMERA_READY_AUTORUN_20261120/recovery_damage_per_seed.csv",
+    "sha256": "6ba07d4f6b7efe9d1085beb194c4096a15a6f2f7cd1af93cf1906a47fd7c7fb8"
+  },
+  "numeric_policy": "CSV scalar strings preserved verbatim to avoid rounding; no PDF transcription",
+  "records": [
+    {
+      "seed": "1",
+      "cities": "5",
+      "aggregation": "five cities equal weight",
+      "base_r1": "0.23504925452028352",
+      "mccr_r1": "0.2670693782543549",
+      "r1_gain": "0.03202012373407135",
+      "recovery_rate_all": "0.06295992999362551",
+      "damage_rate_all": "0.03093980625955416"
+    },
+    {
+      "seed": "2",
+      "cities": "5",
+      "aggregation": "five cities equal weight",
+      "base_r1": "0.23773437693751967",
+      "mccr_r1": "0.26486973875723613",
+      "r1_gain": "0.027135361819716458",
+      "recovery_rate_all": "0.059751969174347296",
+      "damage_rate_all": "0.03261660735463084"
+    },
+    {
+      "seed": "7",
+      "cities": "5",
+      "aggregation": "five cities equal weight",
+      "base_r1": "0.23354105341749376",
+      "mccr_r1": "0.26659322704432703",
+      "r1_gain": "0.03305217362683332",
+      "recovery_rate_all": "0.0647239101087252",
+      "damage_rate_all": "0.03167173648189188"
+    },
+    {
+      "seed": "11",
+      "cities": "5",
+      "aggregation": "five cities equal weight",
+      "base_r1": "0.23713282547097353",
+      "mccr_r1": "0.2655272750565463",
+      "r1_gain": "0.028394449585572728",
+      "recovery_rate_all": "0.06189191279864879",
+      "damage_rate_all": "0.033497463213076076"
+    },
+    {
+      "seed": "42",
+      "cities": "5",
+      "aggregation": "five cities equal weight",
+      "base_r1": "0.23170682604311382",
+      "mccr_r1": "0.26699190522619487",
+      "r1_gain": "0.03528507918308103",
+      "recovery_rate_all": "0.0667477646065473",
+      "damage_rate_all": "0.03146268542346627"
+    }
+  ]
+}

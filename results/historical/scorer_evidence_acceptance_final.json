@@ -1,0 +1,14 @@
+{
+  "record_type": "historical_asset_transcription",
+  "source": {
+    "project_relative_path": "CAMERA_READY_AUTORUN_20261120/scorer_evidence_acceptance_final.json",
+    "sha256": "e011314ea65580e730f3e6cb00645191488158120bd68bf0f15f61a6d3fa3390"
+  },
+  "numeric_policy": "CSV scalar strings preserved verbatim to avoid rounding; no PDF transcription",
+  "records": {
+    "rows": 480,
+    "unique_units": 480,
+    "prediction_files_reloaded": 480,
+    "status": "EVIDENCE_VERIFIED"
+  }
+}

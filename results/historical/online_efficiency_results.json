@@ -1,0 +1,171 @@
+{
+  "record_type": "historical_asset_transcription",
+  "source": {
+    "project_relative_path": "CAMERA_READY_AUTORUN_20261120/online_efficiency_results.csv",
+    "sha256": "047da0d4bc9995520e8ee374b1c001f00ca4b7ec5a509baf80178e21eafe2dfc"
+  },
+  "numeric_policy": "CSV scalar strings preserved verbatim to avoid rounding; no PDF transcription",
+  "records": [
+    {
+      "stage": "TopK_full_stable_sort",
+      "observations": "4041",
+      "mean_ms": "0.21807300177547356",
+      "p50_ms": "0.21130000095581636",
+      "p95_ms": "0.2562000008765608",
+      "queries_per_second": "4585.62037417907",
+      "model": "MCCR",
+      "device": "RTX5070 CUDA",
+      "scope": "actual per-query timings, 3 passes over 1347 frozen-probability queries; excludes frozen backbone and offline stats setup"
+    },
+    {
+      "stage": "Context15",
+      "observations": "4041",
+      "mean_ms": "0.4457608760018867",
+      "p50_ms": "0.432699998782482",
+      "p95_ms": "0.6315000064205378",
+      "queries_per_second": "2243.3552468067373",
+      "model": "MCCR",
+      "device": "RTX5070 CUDA",
+      "scope": "actual per-query timings, 3 passes over 1347 frozen-probability queries; excludes frozen backbone and offline stats setup"
+    },
+    {
+      "stage": "Scorer_with_scaler_transfer",
+      "observations": "4041",
+      "mean_ms": "0.49001739672215766",
+      "p50_ms": "0.46070000098552555",
+      "p95_ms": "0.7056000031298026",
+      "queries_per_second": "2040.743872950709",
+      "model": "MCCR",
+      "device": "RTX5070 CUDA",
+      "scope": "actual per-query timings, 3 passes over 1347 frozen-probability queries; excludes frozen backbone and offline stats setup"
+    },
+    {
+      "stage": "Rerank_TopK",
+      "observations": "4041",
+      "mean_ms": "0.0088729026634442",
+      "p50_ms": "0.008100003469735384",
+      "p95_ms": "0.011500000255182385",
+      "queries_per_second": "112702.69019403729",
+      "model": "MCCR",
+      "device": "RTX5070 CUDA",
+      "scope": "actual per-query timings, 3 passes over 1347 frozen-probability queries; excludes frozen backbone and offline stats setup"
+    },
+    {
+      "stage": "Total_online_rerank",
+      "observations": "4041",
+      "mean_ms": "1.1627241771629622",
+      "p50_ms": "1.131699995312374",
+      "p95_ms": "1.5002000000094995",
+      "queries_per_second": "860.0492013849682",
+      "model": "MCCR",
+      "device": "RTX5070 CUDA",
+      "scope": "actual per-query timings, 3 passes over 1347 frozen-probability queries; excludes frozen backbone and offline stats setup"
+    },
+    {
+      "stage": "feature_expression_FrequencyTime",
+      "observations": "1347",
+      "mean_ms": "0.027623310363956925",
+      "p50_ms": "0.025500004994682968",
+      "p95_ms": "0.04180002288194373",
+      "queries_per_second": "36201.309214003784",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "instrumented expression-only attribution; excludes shared transition/distance setup and includes timer overhead; not standalone group latency"
+    },
+    {
+      "stage": "feature_expression_RecentTransition",
+      "observations": "1347",
+      "mean_ms": "0.017158872097970554",
+      "p50_ms": "0.016600024537183344",
+      "p95_ms": "0.020300001779105514",
+      "queries_per_second": "58278.888862297295",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "instrumented expression-only attribution; excludes shared transition/distance setup and includes timer overhead; not standalone group latency"
+    },
+    {
+      "stage": "feature_expression_UserPreference",
+      "observations": "1347",
+      "mean_ms": "0.013986785221181509",
+      "p50_ms": "0.012500029697548598",
+      "p95_ms": "0.02159999567084019",
+      "queries_per_second": "71496.05747041898",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "instrumented expression-only attribution; excludes shared transition/distance setup and includes timer overhead; not standalone group latency"
+    },
+    {
+      "stage": "feature_expression_Spatial",
+      "observations": "1347",
+      "mean_ms": "0.09645360037815807",
+      "p50_ms": "0.08919999527279288",
+      "p95_ms": "0.14250998574425466",
+      "queries_per_second": "10367.679340940913",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "instrumented expression-only attribution; excludes shared transition/distance setup and includes timer overhead; not standalone group latency"
+    },
+    {
+      "stage": "feature_expression_Category",
+      "observations": "1347",
+      "mean_ms": "0.012238009575639976",
+      "p50_ms": "0.01170000177808106",
+      "p95_ms": "0.014869993174215782",
+      "queries_per_second": "81712.6342171297",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "instrumented expression-only attribution; excludes shared transition/distance setup and includes timer overhead; not standalone group latency"
+    },
+    {
+      "stage": "offline_asset_statistics_setup",
+      "observations": "1",
+      "mean_ms": "21520.061900002474",
+      "p50_ms": "21520.061900002474",
+      "p95_ms": "21520.061900002474",
+      "queries_per_second": "0.04646826782593432",
+      "model": "MCCR",
+      "device": "CPU",
+      "scope": "offline once, not per-query service latency"
+    },
+    {
+      "stage": "dlcm_scorer_adapter",
+      "observations": "4041",
+      "mean_ms": "12.866956941351201",
+      "p50_ms": "12.574300000000704",
+      "p95_ms": "15.17170000000334",
+      "queries_per_second": "77.71845390935044",
+      "model": "dlcm",
+      "device": "CPU official TensorFlow; dedicated mccr_dlcm_tf_cpu environment",
+      "scope": "per-query cached-feature model inference; not complete online pipeline; different runtimes prevent pure hardware comparison"
+    },
+    {
+      "stage": "setrank_scorer_adapter",
+      "observations": "4041",
+      "mean_ms": "5.067417965862897",
+      "p50_ms": "4.96230000135256",
+      "p95_ms": "6.233699998119846",
+      "queries_per_second": "197.33915906218655",
+      "model": "setrank",
+      "device": "RTX5070 CUDA",
+      "scope": "per-query cached-feature model inference; not complete online pipeline; different runtimes prevent pure hardware comparison"
+    }
+  ],
+  "environment": {
+    "cpu": null,
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "cuda": null,
+    "cudnn": null,
+    "pytorch": "2.7.0+cu128",
+    "operating_system": null,
+    "source": {
+      "project_relative_path": "CAMERA_READY_AUTORUN_20261120/online_efficiency_resources.json",
+      "sha256": "38ce3405b0e0cf0d8aac3ee9f05868bdcdd0426d974df176194f96b767483260"
+    },
+    "unrecorded_fields": [
+      "cpu",
+      "cuda",
+      "cudnn",
+      "operating_system"
+    ]
+  }
+}

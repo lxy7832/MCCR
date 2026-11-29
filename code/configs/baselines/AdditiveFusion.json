@@ -1,0 +1,16 @@
+{
+  "model": "AdditiveFusion",
+  "k": 20,
+  "parameters": {
+    "columns": [
+      0,
+      1,
+      7,
+      8,
+      9,
+      10
+    ],
+    "learning_rate": 0.001
+  },
+  "source_task": "04d_additive_fusion.py"
+}

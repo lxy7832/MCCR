@@ -1,0 +1,2 @@
+# Add to the verified PyTorch/numerical environment
+lightgbm==4.6.0

@@ -1,0 +1,21 @@
+{
+  "source": "/mnt/data-inspect/lxy/poi项目/MCCR_当前完整项目/MCCR_当前完整项目/09_论文补充核验/BACKBONE_GENERALIZATION/flashback_massive_steps_melbourne/00_official_reproduction/repo/GETNext/dataset/NYC.zip",
+  "archive_sha256": "5c72fcbadbd287b589a11c660a43d0cae7964d61829df84832c3aa67455ef5e0",
+  "files": [
+    {
+      "file": "NYC/NYC_train.csv",
+      "sha256": "bb1e7b44e484c9338b27dfd67298d6bfb2b958c07ec0aa3036b92d86269dcfa0",
+      "bytes": 16896314
+    },
+    {
+      "file": "NYC/NYC_val.csv",
+      "sha256": "3eeb4e39be8869e4259e9316d1aeda088e0606f7efdb93e3fd436e86cfc58b2e",
+      "bytes": 2106303
+    },
+    {
+      "file": "NYC/NYC_test.csv",
+      "sha256": "c285494e63475512c3c22b37885c70cf0ee89548cbcac109d72ba4e0d02f8f6e",
+      "bytes": 2111049
+    }
+  ]
+}

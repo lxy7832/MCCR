@@ -1,0 +1,47 @@
+[
+  {
+    "path": "data/Main5/melbourne_checkins.csv",
+    "bytes": 4057936,
+    "sha256": "06799eea0b0b73568f2aae34cc1fd4d426939588aea4ab56f1e21faa16652e29"
+  },
+  {
+    "path": "data/Main5/palembang_checkins.csv",
+    "bytes": 2540493,
+    "sha256": "33469a75e99ef1271bea32d982e0a9542d53a006de59046745edd974409a76f5"
+  },
+  {
+    "path": "data/Main5/sydney_checkins.csv",
+    "bytes": 5459110,
+    "sha256": "39b11de2f74ce29fbbcb639998a2db3fe64c9481eaefcb01a3f1e7b82737ead7"
+  },
+  {
+    "path": "data/Main5/tangerang_checkins.csv",
+    "bytes": 7912099,
+    "sha256": "71d960363fd627f78545825c5713c8ec48df0dac761b322ab2ca147a53516ad9"
+  },
+  {
+    "path": "data/Main5/tokyo_checkins.csv",
+    "bytes": 2655997,
+    "sha256": "cb0e9922116fa0edea707b3f43d8875e04d662c74b41cf10c3ee2399a7a674e8"
+  },
+  {
+    "path": "data/NYC/NYC_test.csv",
+    "bytes": 2111049,
+    "sha256": "c285494e63475512c3c22b37885c70cf0ee89548cbcac109d72ba4e0d02f8f6e"
+  },
+  {
+    "path": "data/NYC/NYC_train.csv",
+    "bytes": 16896314,
+    "sha256": "bb1e7b44e484c9338b27dfd67298d6bfb2b958c07ec0aa3036b92d86269dcfa0"
+  },
+  {
+    "path": "data/NYC/NYC_val.csv",
+    "bytes": 2106303,
+    "sha256": "3eeb4e39be8869e4259e9316d1aeda088e0606f7efdb93e3fd436e86cfc58b2e"
+  },
+  {
+    "path": "data/NYC/source_manifest.json",
+    "bytes": 799,
+    "sha256": "4428196aa7267ea5ec61ba57e588ddfe57be1c14844ed170af6da1c899d1ea69"
+  }
+]

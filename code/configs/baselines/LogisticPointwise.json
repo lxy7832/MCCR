@@ -1,0 +1,8 @@
+{
+  "model": "LogisticPointwise",
+  "k": 20,
+  "parameters": {
+    "C": 1.0
+  },
+  "source_task": "04c_logistic_pointwise.py"
+}

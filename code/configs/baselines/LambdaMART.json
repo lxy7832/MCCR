@@ -1,0 +1,13 @@
+{
+  "model": "LambdaMART",
+  "k": 20,
+  "parameters": {
+    "objective": "lambdarank",
+    "n_estimators": 100,
+    "num_leaves": 15,
+    "learning_rate": 0.05,
+    "n_jobs": 3,
+    "verbosity": -1
+  },
+  "source_task": "12_extended_scorer_experiments.py"
+}

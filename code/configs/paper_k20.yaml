@@ -1,0 +1,54 @@
+method:
+  predictor: single_frozen_sthgcn
+  candidate_refinement: true
+
+candidate:
+  k: 20
+  stable_sort: true
+
+feature:
+  base_score_dim: 1
+  context_dim: 15
+  total_dim: 16
+  base_score: log(max(probability, 1e-12))
+
+scorer:
+  type: mlp_direct
+  hidden_dims: [64, 32]
+  activation: ReLU
+  dropout: null
+  normalization: null
+
+training:
+  loss: candidate_listwise_cross_entropy
+  optimizer: Adam
+  learning_rate: city_specific_frozen
+  learning_rate_grid: [0.0001, 0.0003, 0.001, 0.003, 0.01]
+  epochs: 80
+  batch_size: full_candidate_list
+  weight_decay: 0.0001
+  ranker_seed: 20260829
+  teacher_seeds: [1, 2, 42, 7, 11]
+  scaler_scope: covered_train_candidate_rows_only
+
+evaluation:
+  metrics: [Recall@1, Recall@5, Recall@10, Recall@20, NDCG@5, MRR]
+  reranking: candidate_only_then_append_untouched_base_order
+  missing_target_candidate: exclude_from_fitting_loss
+
+datasets:
+  - Melbourne
+  - Sydney
+  - Palembang
+  - Tokyo
+  - Tangerang
+  - Foursquare-NYC
+
+paths:
+  # 配置文件位于 01_核心代码/MCCR_clean/configs，向上三级才是项目根目录。
+  project_root: ../../../MCCR_Experiment_Assets
+  data_root: 03_当前数据
+  oof_root: 04_冻结基础资产/OOF预测
+  test_root: 04_冻结基础资产/TEST预测
+  freeze_manifest: 06_正式协议与冻结参数/MatchedGeneric/02_frozen/FREEZE_MANIFEST.json
+  hyperparameters: 06_正式协议与冻结参数/MatchedGeneric/02_frozen/FROZEN_CITY_HYPERPARAMS.csv

@@ -1,0 +1,14 @@
+{
+  "configs/protocol_inputs/protocol/default.yml": "8d2b08ae7b4e1d4c2290e60284161c6d3c331b97f691cc11fb400a7465ea35a4",
+  "configs/protocol_inputs/protocol/effective_sthgcn_seed1.yml": "d051b8ffbbf62d6f67a0853444de232dbd0a133789d9b362fe8a418aff4eacb3",
+  "configs/protocol_inputs/protocol/formal_run_config.json": "4aaf9e90a0a8668800857e50c47ef3885c570e62a6d20aad32022fc6dd6c00ef",
+  "configs/protocol_inputs/protocol/FROZEN_CITY_HYPERPARAMS.csv": "52c557566dc7488913ee92ebe68744ab842cea06d4b911efbaf888b16f490506",
+  "configs/protocol_inputs/protocol/OOF_CANONICAL_ASSIGNMENT.csv": "072fa186c521113c2a3ebcfe397f4fb70ff33020ec3284b1a5477226acd5eab5",
+  "configs/protocol_inputs/protocol/paper_k20.yaml": "4135545cfb12cfd7a4a210eab3ed53a2e82f081ecd7415d92660f3d541a3bd2a",
+  "configs/protocol_inputs/protocol/prepare_sthgcn_graph_palembang.json": "487048ebae2929478d77a5cfaf6af050fa37def8efe96f4738db0bfc07742efa",
+  "configs/protocol_inputs/protocol/training.json": "46e758840b2fab5cc16fb3b8e598be01b5ef1423aa59dc48ca2026dadc97c20a",
+  "configs/protocol_inputs/published_splits/palembang_checkins_test.csv": "655b84cb62f5a4f3b8e4acd66b306c5745045249af375a8503ca74d70582b39d",
+  "configs/protocol_inputs/published_splits/palembang_checkins_train.csv": "116f200ef8ff9859ecc298e0c8544e66c740503d7b92aa0a508c8018bde64079",
+  "configs/protocol_inputs/published_splits/palembang_checkins_validation.csv": "c062fc905abda8c1cec79a7827da77bcc33b2620b5eb0dc2f16e6405cd979347",
+  "data/Main5/palembang_checkins.csv": "33469a75e99ef1271bea32d982e0a9542d53a006de59046745edd974409a76f5"
+}

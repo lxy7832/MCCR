@@ -1,0 +1,34 @@
+{
+  "model": "AdditiveFusion",
+  "city": "nyc",
+  "seed": 1,
+  "k": 20,
+  "queries": 1347,
+  "metrics": {
+    "Recall@1": 0.2412769116555308,
+    "Recall@5": 0.48478099480326653,
+    "Recall@10": 0.5924276169265034,
+    "Recall@20": 0.6703786191536748,
+    "NDCG@5": 0.3718649495950826,
+    "MRR": 0.3564100819873897
+  },
+  "statistical_scope": "single frozen backbone seed; TEST evaluation only",
+  "protocol": {
+    "model": "AdditiveFusion",
+    "k": 20,
+    "parameters": {
+      "columns": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        10
+      ],
+      "learning_rate": 0.001
+    },
+    "source_task": "04d_additive_fusion.py"
+  },
+  "config": "external frozen-asset paper_k20 configuration",
+  "kind": "new_validation_run_not_historical_paper_result"
+}

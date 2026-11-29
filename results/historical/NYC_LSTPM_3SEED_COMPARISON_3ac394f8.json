@@ -1,0 +1,360 @@
+{
+  "record_type": "historical_asset_transcription",
+  "source": {
+    "project_relative_path": "LSTPM_NYC_3SEED_SUPPLEMENT_20261120/NYC_LSTPM_3SEED_COMPARISON.csv",
+    "sha256": "3ac394f825bc46d87cc564fdd7fe14d87c249d9177f4880306e4e36cb40b1bc8"
+  },
+  "numeric_policy": "CSV strings preserved verbatim",
+  "records": [
+    {
+      "seed": "1",
+      "metric": "Recall@1",
+      "Base": "0.22717149220489977",
+      "MCCR": "0.2613214550853749",
+      "paired_gain": "0.03414996288047514",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "Recall@5",
+      "Base": "0.5025983667409057",
+      "MCCR": "0.5374907201187825",
+      "paired_gain": "0.03489235337787677",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "Recall@10",
+      "Base": "0.5991091314031181",
+      "MCCR": "0.6280623608017817",
+      "paired_gain": "0.028953229398663627",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "Recall@20",
+      "Base": "0.6785449146250928",
+      "MCCR": "0.6785449146250928",
+      "paired_gain": "0.0",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "NDCG@5",
+      "Base": "0.37146108316545",
+      "MCCR": "0.4101630179591719",
+      "paired_gain": "0.038701934793721915",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "NDCG@10",
+      "Base": "0.4031906985069408",
+      "MCCR": "0.43984392161936503",
+      "paired_gain": "0.03665322311242425",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "1",
+      "metric": "MRR",
+      "Base": "0.34928950214765553",
+      "MCCR": "0.3861491890138067",
+      "paired_gain": "0.03685968686615115",
+      "recovery": "107",
+      "damage": "61",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "Recall@1",
+      "Base": "0.22865627319970305",
+      "MCCR": "0.25983667409057165",
+      "paired_gain": "0.031180400890868598",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "Recall@5",
+      "Base": "0.504083147735709",
+      "MCCR": "0.5374907201187825",
+      "paired_gain": "0.03340757238307357",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "Recall@10",
+      "Base": "0.6050482553823311",
+      "MCCR": "0.6273199703043801",
+      "paired_gain": "0.022271714922049046",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "Recall@20",
+      "Base": "0.6785449146250928",
+      "MCCR": "0.6785449146250928",
+      "paired_gain": "0.0",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "NDCG@5",
+      "Base": "0.3758386728593482",
+      "MCCR": "0.4090357121574973",
+      "paired_gain": "0.0331970392981491",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "NDCG@10",
+      "Base": "0.4089615549619705",
+      "MCCR": "0.4382757888702592",
+      "paired_gain": "0.02931423390828869",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "0",
+      "metric": "MRR",
+      "Base": "0.35468054793342196",
+      "MCCR": "0.384647833837792",
+      "paired_gain": "0.029967285904370033",
+      "recovery": "100",
+      "damage": "58",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "Recall@1",
+      "Base": "0.2167780252412769",
+      "MCCR": "0.26280623608017817",
+      "paired_gain": "0.04602821083890127",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "Recall@5",
+      "Base": "0.5077951002227171",
+      "MCCR": "0.5389755011135857",
+      "paired_gain": "0.031180400890868598",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "Recall@10",
+      "Base": "0.6087602078693393",
+      "MCCR": "0.6347438752783965",
+      "paired_gain": "0.02598366740905722",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "Recall@20",
+      "Base": "0.6748329621380846",
+      "MCCR": "0.6748329621380846",
+      "paired_gain": "0.0",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "NDCG@5",
+      "Base": "0.36931967382432407",
+      "MCCR": "0.4111203487081497",
+      "paired_gain": "0.041800674883825606",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "NDCG@10",
+      "Base": "0.4023341379125172",
+      "MCCR": "0.44232309335451125",
+      "paired_gain": "0.039988955441994045",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "2",
+      "metric": "MRR",
+      "Base": "0.34438430366654627",
+      "MCCR": "0.38686172443395783",
+      "paired_gain": "0.04247742076741157",
+      "recovery": "125",
+      "damage": "63",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "Recall@1",
+      "Base": "0.22420193021529322",
+      "MCCR": "0.2613214550853749",
+      "paired_gain": "0.03711952487008167",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "Recall@1",
+      "Base": "0.006472010309637235",
+      "MCCR": "0.0014847809948032586",
+      "paired_gain": "0.00785672252728906",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "Recall@5",
+      "Base": "0.5048255382331105",
+      "MCCR": "0.5379856471170502",
+      "paired_gain": "0.033160108883939644",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "Recall@5",
+      "Base": "0.0026767270047987823",
+      "MCCR": "0.0008572387070372696",
+      "paired_gain": "0.0018683084472335522",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "Recall@10",
+      "Base": "0.6043058648849294",
+      "MCCR": "0.6300420687948528",
+      "paired_gain": "0.0257362039099233",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "Recall@10",
+      "Base": "0.004868180047737181",
+      "MCCR": "0.004088768038074345",
+      "paired_gain": "0.003347624166906324",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "Recall@20",
+      "Base": "0.6773075971294235",
+      "MCCR": "0.6773075971294235",
+      "paired_gain": "0.0",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "Recall@20",
+      "Base": "0.0021430967675932703",
+      "MCCR": "0.0021430967675932703",
+      "paired_gain": "0.0",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "NDCG@5",
+      "Base": "0.3722064766163741",
+      "MCCR": "0.41010635960827296",
+      "paired_gain": "0.03789988299189887",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "NDCG@5",
+      "Base": "0.003322806893602415",
+      "MCCR": "0.001043472574447413",
+      "paired_gain": "0.004357533894576778",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "NDCG@10",
+      "Base": "0.40482879712714287",
+      "MCCR": "0.44014760128137853",
+      "paired_gain": "0.03531880415423566",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "NDCG@10",
+      "Base": "0.0036046067058663925",
+      "MCCR": "0.0020406700860016937",
+      "paired_gain": "0.005461037028121861",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "mean",
+      "metric": "MRR",
+      "Base": "0.34945145124920796",
+      "MCCR": "0.38588624909518554",
+      "paired_gain": "0.036434797845977585",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    },
+    {
+      "seed": "sample_std_ddof1",
+      "metric": "MRR",
+      "Base": "0.005150032245958553",
+      "MCCR": "0.0011301243044688771",
+      "paired_gain": "0.0062658811497242626",
+      "recovery": "",
+      "damage": "",
+      "queries": "1347"
+    }
+  ]
+}
