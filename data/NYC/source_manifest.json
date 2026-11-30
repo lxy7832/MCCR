@@ -1,5 +1,5 @@
 {
-  "source": "/mnt/data-inspect/lxy/poi项目/MCCR_当前完整项目/MCCR_当前完整项目/09_论文补充核验/BACKBONE_GENERALIZATION/flashback_massive_steps_melbourne/00_official_reproduction/repo/GETNext/dataset/NYC.zip",
+  "source": "https://github.com/songyangme/GETNext/blob/master/dataset/NYC.zip",
   "archive_sha256": "5c72fcbadbd287b589a11c660a43d0cae7964d61829df84832c3aa67455ef5e0",
   "files": [
     {

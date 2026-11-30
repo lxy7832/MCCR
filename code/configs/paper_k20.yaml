@@ -45,7 +45,7 @@ datasets:
   - Foursquare-NYC
 
 paths:
-  # 配置文件位于 01_核心代码/MCCR_clean/configs，向上三级才是项目根目录。
+  # External asset root relative to this config; override with MCCR_ASSET_ROOT.
   project_root: ../../../MCCR_Experiment_Assets
   data_root: 03_当前数据
   oof_root: 04_冻结基础资产/OOF预测

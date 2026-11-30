@@ -1,51 +1,103 @@
 # MCCR
 
-Mobility Context Candidate Refinement reranks frozen STHGCN or LSTPM candidates using a base score and 15 mobility-context features.
+Mobility Context Candidate Refinement for Next POI Recommendation reranks a frozen STHGCN or LSTPM candidate list using the base score and 15 mobility-context features. It preserves candidate membership and the base ranking outside Top-K.
 
-## Layout
+## Repository
 
-`data/`: eight raw CSV files for NYC and five Massive-STEPS cities. `configs/protocol_inputs/`: fixed Palembang partitions, OOF assignment and protocol inputs. `code/src/`: models, Context15, LOO, scaling, scorers, ranking and metrics. `code/configs/`: formal configurations and four baseline configurations. `code/experiments/`: analysis and comparison entry points. `code/vendor/` and `licenses/`: third-party implementations and notices. `results/historical/`: historical experiment evidence; `results/recomputed/`: separate validation/statistical/timing outputs.
+| Directory | Contents |
+| --- | --- |
+| `code/` | Backbones, MCCR, baseline implementations and analysis entry points |
+| `configs/protocol_inputs/` | Palembang fixed partitions, OOF assignment and protocol inputs |
+| `data/` | Eight upstream CSV tables; see [data/README.md](data/README.md) |
+| `experiments/`, `train/` | Palembang STHGCN pipeline and training helpers |
+| `results/historical/` | Historical experiment evidence |
+| `results/recomputed/` | Separate recalculations, baseline validation and timing outputs |
+| `licenses/` | Required third-party license texts |
 
-## Environment
+## Installation
 
-Python3.10. STHGCN uses PyTorch2.7.0+cu128 and matching torch-geometric/torch-scatter/torch-sparse; see `code/requirements-sthgcn-verified.txt`. LSTPM preprocessing requires NumPy1.26.4 and scikit-learn1.5.2; see `code/requirements-pytorch-verified-lock.txt`. Use separate environments for the two backbones. Install `code/requirements-baselines.txt` for LightGBM4.6.0. DLCM runtime requirements are in `code/DEPENDENCIES.md`.
-
-## Raw data, preprocessing and training
-
-Run commands from the MCCR directory. Outputs must be outside the source directory.
+Use Python 3.10 and separate STHGCN and LSTPM environments. Install the CUDA-specific PyTorch and graph wheels before numerical requirements. Exact commands and the separate DLCM environment are in [code/DEPENDENCIES.md](code/DEPENDENCIES.md).
 
 ```sh
+# STHGCN: activate a Python 3.10 environment first
+python -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+python -m pip install torch-sparse torch-scatter -f https://data.pyg.org/whl/torch-2.7.0+cu128.html
+python -m pip install -r code/requirements-sthgcn-verified.txt
+python -m pip install scipy==1.13.1 tqdm==4.67.1
+```
+
+```sh
+# LSTPM: use a separate Python 3.10 environment
+python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+python -m pip install -r code/requirements.txt
+```
+
+`code/requirements-pytorch-verified-lock.txt` records the historical Linux stack, including graph wheels; use matching wheel indexes rather than treating CUDA packages as platform-independent. Keep scikit-learn 1.5.2 for LSTPM trajectory-group folds. For the four shared-feature baselines, additionally install `code/requirements-baselines.txt`.
+
+## Raw data and the Palembang pipeline
+
+Run all commands from the repository root and write generated outputs outside it. The unified complete raw-data route is bound to **Palembang K=20, STHGCN seed 1 or LSTPM seed 0**. Other city configurations and research entry points are retained; this route does not establish independent validation of all six cities.
+
+```sh
+python code/read_raw_data.py --data-path data --city palembang
 python run.py --backbone sthgcn --city palembang --seed 1 --check-only
 python run.py --backbone lstpm --city palembang --seed 0 --check-only
+```
+
+Run each backbone in its matching environment:
+
+```sh
 python run.py --backbone sthgcn --city palembang --seed 1 --stage preprocess --output ../sthgcn_run
 python run.py --backbone lstpm --city palembang --seed 0 --stage preprocess --output ../lstpm_run
 python run.py --backbone sthgcn --city palembang --seed 1 --stage all --output ../sthgcn_run
 python run.py --backbone lstpm --city palembang --seed 0 --stage all --output ../lstpm_run
 ```
 
-The unified raw-data pipeline binds the packaged Palembang protocols. Stage choices are `preprocess`, `base`, `oof`, `mccr`, `evaluate`, `all`; each includes prerequisites and reuses completed outputs. STHGCN preprocessing includes graph construction. Training builds Base and three-fold OOF predictions, fits TRAIN-only scaling and the MCCR listwise scorer, then evaluates frozen TEST queries. MCCR changes only candidate ordering and preserves the remaining base ranking. Model-specific prediction entry points are `code/export_predictions.py`, `code/run_lstpm.py` and `train/infer_sthgcn_full.py`; consult their `--help` for explicit configurations and checkpoints.
+Stages are `preprocess`, `base`, `oof`, `mccr`, `evaluate`, `all`; each includes prerequisites and reuses completed outputs. STHGCN preprocessing builds the graph. The full route trains Base and three-fold OOF models, fits TRAIN-only scaling and the MCCR listwise scorer, and evaluates TEST. Inspect the result paths printed by the pipeline.
 
-## Shared-feature baselines
+## Frozen-model inference and external assets
 
-Provide an external `paper_k20.yaml` whose paths resolve formal frozen assets:
+Raw CSVs and the packaged Palembang protocol are included. Full frozen checkpoints, scorers/scalers, OOF/TEST predictions and generated preprocessing data are external. Request these assets and their formal city/seed branch configurations from the authors; there is no packaged download endpoint.
+
+Frozen-weight inference uses a branch JSON with `roots`, `resources` and input hashes. Each root is resolved relative to that JSON; each resource names a root and a path. Supply the actual external branch configuration:
 
 ```sh
-python code/experiments/run_shared_baselines.py --baseline-config code/configs/baselines/LinearDirect.json --config /path/to/paper_k20.yaml --city nyc --seed 1 --output /path/to/output/linear.json
+python code/run_mccr.py --config ../frozen_assets/branch.json --output ../inference_run
 ```
 
-Replace `LinearDirect.json` with `LogisticPointwise.json`, `LambdaMART.json` or `AdditiveFusion.json`. All four methods train on OOF inputs and evaluate TEST once; each writes JSON.
+`code/export_predictions.py` and `code/run_lstpm.py` expose backbone prediction commands; use their `--help` to supply the matching checkpoints/configurations.
+
+The shared-feature experiments use `code/configs/paper_k20.yaml`. Set `MCCR_ASSET_ROOT` to the supplied frozen `MCCR_PROJECT` asset directory (shell environment variable), or set `paths.project_root` relative to an external copy of the YAML. Its data, OOF, TEST, freeze-manifest and hyperparameter paths must match the actual supplied asset layout. The environment override changes resource location only, not the experimental protocol.
+
+## Four shared-feature baselines
+
+After installing `code/requirements-baselines.txt` and providing frozen assets:
+
+```sh
+python code/experiments/run_shared_baselines.py --baseline-config code/configs/baselines/LinearDirect.json --config code/configs/paper_k20.yaml --city nyc --seed 1 --output ../baseline_run/linear.json
+```
+
+Replace `LinearDirect.json` with `LogisticPointwise.json`, `LambdaMART.json` or `AdditiveFusion.json`. All four fit on OOF inputs and evaluate TEST once. These are new-run outputs, separate from preserved historical paper results.
 
 ## Bootstrap and latency
 
+These commands need the external original source-project layout, including `nextpoi/POI_Code` configuration templates and `nextpoi/POI_Data` frozen assets. A clone of this repository alone is insufficient. Pass the supplied project root explicitly:
+
 ```sh
-python code/experiments/run_lstpm_bootstrap.py --source-project /path/to/original_mccr --output /path/to/output/bootstrap
-python code/experiments/run_latency.py --source-project /path/to/original_mccr --output /path/to/output/latency
+python code/experiments/run_lstpm_bootstrap.py --source-project ../original_mccr --output ../bootstrap_run
+python code/experiments/run_latency.py --source-project ../original_mccr --output ../latency_run
 ```
 
-The source project supplies formal configuration templates and frozen experiment assets. Bootstrap uses seed42 and10000 paired query draws without LSTPM training; output includes `lstpm_bootstrap_results.json`. Latency uses NYC seed1 K20, batch1, ten scorer warmups and three complete query passes with CUDA synchronization. It includes candidate sorting, Context15, scaler/transfer/scorer and reranking, excluding backbone inference and offline setup. `latency_results.json` records mean/P50/P95/standard deviation, query count and environment. Existing4041-query measurements are retained; timings depend on current machine load.
+Bootstrap uses seed 42 and 10,000 paired query draws without retraining LSTPM; it writes `lstpm_bootstrap_results.json`. Latency uses NYC seed 1, K=20, batch size 1, ten warmups and three complete query passes with CUDA synchronization. It includes sorting, Context15, scaler/transfer/scorer and reranking, and excludes backbone inference and offline setup. Existing 4,041-query measurements remain in `results/`; rerunning these commands is optional.
 
-## Results and sources
+## Paper results and provenance
 
-`PROVENANCE.md` maps paper tables and figures to JSON and source hashes. `results/source_manifest.json` records original files; `results/raw_data_manifest.json` hashes the eight raw CSV files. Historical values retain original precision. Newly calculated statistics, four NYC seed1 baseline validation outputs and current timing measurements are stored separately. Original input-ablation numeric files are not included where no source was found.
+[PROVENANCE.md](PROVENANCE.md) maps Tables 2–8 and Figure 2 to result files, metrics and seeds. `results/source_manifest.json` retains original source identifiers and SHA256 values; `results/raw_data_manifest.json` identifies the eight raw CSVs. `results/recomputed/table6_input_ablation.json` retains all 90 calculation units separately from available historical Table 6 values. Missing historical BaseScoreOnly evidence is not relabeled as recovered paper evidence.
 
-Raw CSV data and protocol inputs are included directly. Full frozen model assets, checkpoints, scorers/scalers, OOF/TEST caches and generated preprocessing data are excluded. Contact the authors for frozen assets and additional city/seed inputs. Verify the release with `SHA256SUMS.txt`.
+`external://mccr-source/` identifiers denote omitted original-project assets, not paths inside this repository. See PROVENANCE for resolution and hash conventions. `SHA256SUMS.txt` checks the current delivered files, excluding itself.
+
+## Third-party sources
+
+The repository includes adapted [STHGCN](https://github.com/alipay/Spatio-Temporal-Hypergraph-Model), [LibCity](https://github.com/LibCity/Bigscity-LibCity) / [LSTPM](https://github.com/NLPWM-WHU/LSTPM) and DLCM components. LibCity LSTPM source identity and its adapter changes are recorded by `code/src/lstpm_nyc_runtime/lstpm_adapter.py`; Massive-STEPS commit identity is recorded there too. These packaged copies include local import/runtime adaptations; consult the original projects for their unchanged implementations.
+
+Keep existing source copyright headers and the Apache-2.0 texts in `licenses/LibCity_LICENSE` and `licenses/DLCM_LICENSE` when redistributing the corresponding code. The Apache-2.0 terms also cover the upstream STHGCN and Massive-STEPS components; their upstream links identify the respective works. No license is assigned here to MCCR as a whole. Data usage follows the upstream datasets' terms, separately from code licenses.

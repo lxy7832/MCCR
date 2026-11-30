@@ -1,0 +1,37 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+# Generated runs, logs and frozen prediction/model assets
+/logs/
+/runs/
+/outputs/
+/cache/
+/tensorboard/
+*.log
+*.tfevents.*
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

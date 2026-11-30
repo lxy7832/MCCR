@@ -4,6 +4,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import os
+
 import yaml
 
 
@@ -75,7 +77,8 @@ def load_config(path: str | Path | None = None) -> PaperConfig:
     config_path = Path(path) if path is not None else Path(__file__).resolve().parents[2] / "configs" / "paper_k20.yaml"
     config_path = config_path.resolve()
     raw = yaml.safe_load(config_path.read_text(encoding="utf-8"))
-    root = (config_path.parent / raw["paths"]["project_root"]).resolve()
+    asset_root = os.environ.get("MCCR_ASSET_ROOT")
+    root = Path(asset_root).expanduser().resolve() if asset_root else (config_path.parent / raw["paths"]["project_root"]).resolve()
     cfg = PaperConfig(config_path, root, raw)
     cfg.validate()
     return cfg

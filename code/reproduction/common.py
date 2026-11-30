@@ -20,7 +20,7 @@ def csvout(path,rows,fields=None):
  with p.open('w',newline='',encoding='utf-8-sig') as f:
   w=csv.DictWriter(f,fieldnames=keys,extrasaction='ignore');w.writeheader();w.writerows(rows)
 def guard(task,estimate=2_000_000,intensive=False):
- free=shutil.disk_usage('C:/').free;size=sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file())
+ free=shutil.disk_usage(OUT).free;size=sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file())
  row={'time':datetime.datetime.now().isoformat(),'task':task,'free_bytes':free,'output_bytes':size,'estimated_additional_bytes':estimate,'warning_3GB':size>=3_000_000_000,'storage_intensive':intensive}
  with (OUT/'disk_preflight.jsonl').open('a',encoding='utf8') as f:f.write(json.dumps(row)+'\n')
  print(json.dumps(row),flush=True)

@@ -23,3 +23,9 @@
 Historical source paths and SHA256 are retained in `results/source_manifest.json` and individual result records. Raw-data hashes are in `results/raw_data_manifest.json`. Main5 uses equal city weights within each seed, followed by five-seed mean and sample SD.
 
 Table 6 historical BaseScoreOnly results were not found; the complete new calculation is stored separately and does not replace paper values. Table 8 recovery-rank-bin counts are not present in the per-city result file.
+
+## Source identifiers and current-file checksums
+
+`external://mccr-source/<path>` identifies an asset under the original MCCR source-project root. Resolve it only against a separately supplied original project; these assets are not included in this repository. The retained suffix distinguishes the city, seed, model and artifact. Historical relative source identifiers (for example `CAMERA_READY_AUTORUN_20261120/` and `nextpoi/`) use the same original-project namespace unless they name an existing packaged file. The NYC archive source is identified by its GETNext upstream URL and original archive hash.
+
+Hashes embedded in historical result records and `results/source_manifest.json` identify the original generating inputs or source records, not edited public copies. They remain unchanged. `SHA256SUMS.txt` gives current packaged-file hashes. Absolute machine paths in historical `source`, `evidence` and artifact records were converted to external identifiers without changing metrics, seeds or model parameters. The internal scorer acceptance-count summary was removed; all paper result records remain in the files mapped above.

@@ -24,7 +24,7 @@
       "eligible_base_wrong_covered": "544",
       "uncovered_n": "444",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\nyc\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/nyc/seed_1_rank_orders.npy"
     },
     {
       "city": "nyc",
@@ -44,7 +44,7 @@
       "eligible_base_wrong_covered": "533",
       "uncovered_n": "453",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\nyc\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/nyc/seed_2_rank_orders.npy"
     },
     {
       "city": "nyc",
@@ -64,7 +64,7 @@
       "eligible_base_wrong_covered": "553",
       "uncovered_n": "442",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\nyc\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/nyc/seed_42_rank_orders.npy"
     },
     {
       "city": "nyc",
@@ -84,7 +84,7 @@
       "eligible_base_wrong_covered": "525",
       "uncovered_n": "459",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\nyc\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/nyc/seed_7_rank_orders.npy"
     },
     {
       "city": "nyc",
@@ -104,7 +104,7 @@
       "eligible_base_wrong_covered": "550",
       "uncovered_n": "442",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\nyc\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/nyc/seed_11_rank_orders.npy"
     },
     {
       "city": "melbourne",
@@ -124,7 +124,7 @@
       "eligible_base_wrong_covered": "299",
       "uncovered_n": "651",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\melbourne\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/melbourne/seed_1_rank_orders.npy"
     },
     {
       "city": "melbourne",
@@ -144,7 +144,7 @@
       "eligible_base_wrong_covered": "312",
       "uncovered_n": "647",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\melbourne\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/melbourne/seed_2_rank_orders.npy"
     },
     {
       "city": "melbourne",
@@ -164,7 +164,7 @@
       "eligible_base_wrong_covered": "306",
       "uncovered_n": "650",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\melbourne\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/melbourne/seed_42_rank_orders.npy"
     },
     {
       "city": "melbourne",
@@ -184,7 +184,7 @@
       "eligible_base_wrong_covered": "310",
       "uncovered_n": "651",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\melbourne\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/melbourne/seed_7_rank_orders.npy"
     },
     {
       "city": "melbourne",
@@ -204,7 +204,7 @@
       "eligible_base_wrong_covered": "300",
       "uncovered_n": "655",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\melbourne\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/melbourne/seed_11_rank_orders.npy"
     },
     {
       "city": "sydney",
@@ -224,7 +224,7 @@
       "eligible_base_wrong_covered": "394",
       "uncovered_n": "799",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\sydney\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/sydney/seed_1_rank_orders.npy"
     },
     {
       "city": "sydney",
@@ -244,7 +244,7 @@
       "eligible_base_wrong_covered": "385",
       "uncovered_n": "812",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\sydney\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/sydney/seed_2_rank_orders.npy"
     },
     {
       "city": "sydney",
@@ -264,7 +264,7 @@
       "eligible_base_wrong_covered": "378",
       "uncovered_n": "815",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\sydney\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/sydney/seed_42_rank_orders.npy"
     },
     {
       "city": "sydney",
@@ -284,7 +284,7 @@
       "eligible_base_wrong_covered": "401",
       "uncovered_n": "792",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\sydney\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/sydney/seed_7_rank_orders.npy"
     },
     {
       "city": "sydney",
@@ -304,7 +304,7 @@
       "eligible_base_wrong_covered": "386",
       "uncovered_n": "809",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\sydney\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/sydney/seed_11_rank_orders.npy"
     },
     {
       "city": "palembang",
@@ -324,7 +324,7 @@
       "eligible_base_wrong_covered": "250",
       "uncovered_n": "313",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\palembang\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/palembang/seed_1_rank_orders.npy"
     },
     {
       "city": "palembang",
@@ -344,7 +344,7 @@
       "eligible_base_wrong_covered": "237",
       "uncovered_n": "320",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\palembang\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/palembang/seed_2_rank_orders.npy"
     },
     {
       "city": "palembang",
@@ -364,7 +364,7 @@
       "eligible_base_wrong_covered": "232",
       "uncovered_n": "338",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\palembang\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/palembang/seed_42_rank_orders.npy"
     },
     {
       "city": "palembang",
@@ -384,7 +384,7 @@
       "eligible_base_wrong_covered": "248",
       "uncovered_n": "313",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\palembang\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/palembang/seed_7_rank_orders.npy"
     },
     {
       "city": "palembang",
@@ -404,7 +404,7 @@
       "eligible_base_wrong_covered": "240",
       "uncovered_n": "314",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\palembang\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/palembang/seed_11_rank_orders.npy"
     },
     {
       "city": "tokyo",
@@ -424,7 +424,7 @@
       "eligible_base_wrong_covered": "285",
       "uncovered_n": "394",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tokyo\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tokyo/seed_1_rank_orders.npy"
     },
     {
       "city": "tokyo",
@@ -444,7 +444,7 @@
       "eligible_base_wrong_covered": "280",
       "uncovered_n": "392",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tokyo\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tokyo/seed_2_rank_orders.npy"
     },
     {
       "city": "tokyo",
@@ -464,7 +464,7 @@
       "eligible_base_wrong_covered": "289",
       "uncovered_n": "389",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tokyo\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tokyo/seed_42_rank_orders.npy"
     },
     {
       "city": "tokyo",
@@ -484,7 +484,7 @@
       "eligible_base_wrong_covered": "294",
       "uncovered_n": "386",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tokyo\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tokyo/seed_7_rank_orders.npy"
     },
     {
       "city": "tokyo",
@@ -504,7 +504,7 @@
       "eligible_base_wrong_covered": "292",
       "uncovered_n": "385",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tokyo\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tokyo/seed_11_rank_orders.npy"
     },
     {
       "city": "tangerang",
@@ -524,7 +524,7 @@
       "eligible_base_wrong_covered": "906",
       "uncovered_n": "987",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tangerang\\seed_1_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tangerang/seed_1_rank_orders.npy"
     },
     {
       "city": "tangerang",
@@ -544,7 +544,7 @@
       "eligible_base_wrong_covered": "889",
       "uncovered_n": "983",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tangerang\\seed_2_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tangerang/seed_2_rank_orders.npy"
     },
     {
       "city": "tangerang",
@@ -564,7 +564,7 @@
       "eligible_base_wrong_covered": "910",
       "uncovered_n": "991",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tangerang\\seed_42_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tangerang/seed_42_rank_orders.npy"
     },
     {
       "city": "tangerang",
@@ -584,7 +584,7 @@
       "eligible_base_wrong_covered": "871",
       "uncovered_n": "1021",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tangerang\\seed_7_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tangerang/seed_7_rank_orders.npy"
     },
     {
       "city": "tangerang",
@@ -604,7 +604,7 @@
       "eligible_base_wrong_covered": "897",
       "uncovered_n": "992",
       "query_candidate_tail_checks": "PASS",
-      "evidence": "C:\\Users\\20600\\Desktop\\mccr\\nextpoi\\POI_Data\\assets\\MCCR_PROJECT\\05_当前正式结果\\01_K20主结果\\09_canonical_k20\\rank_orders\\tangerang\\seed_11_rank_orders.npy"
+      "evidence": "external://mccr-source/nextpoi/POI_Data/assets/MCCR_PROJECT/05_当前正式结果/01_K20主结果/09_canonical_k20/rank_orders/tangerang/seed_11_rank_orders.npy"
     }
   ]
 }

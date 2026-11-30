@@ -7,13 +7,6 @@
     "source_aliases": []
   },
   {
-    "result_file": "results/historical/scorer_evidence_acceptance_final.json",
-    "source": "CAMERA_READY_AUTORUN_20261120/scorer_evidence_acceptance_final.json",
-    "sha256": "e011314ea65580e730f3e6cb00645191488158120bd68bf0f15f61a6d3fa3390",
-    "records": null,
-    "source_aliases": []
-  },
-  {
     "result_file": "results/historical/recovery_damage_per_city.json",
     "source": "CAMERA_READY_AUTORUN_20261120/recovery_damage_per_city.csv",
     "sha256": "23e584fea30a58f88d8665e354bdd97818d450573e75244e802a8d75670246f8",
